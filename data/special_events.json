@@ -40,6 +40,14 @@
     "emoji": "🌌"
   },
   {
+    "id": "kapi-birthday",
+    "name": "卡皮生日",
+    "type": "fixed",
+    "month": 4,
+    "day": 19,
+    "emoji": "🦎"
+  },
+  {
     "id": "shun-birthday",
     "name": "小舜生日",
     "type": "fixed",

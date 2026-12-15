@@ -53,7 +53,8 @@ async function sendPush(projectId: string, accessToken: string, token: string, t
       },
     }),
   });
-  if (!r.ok) throw new Error(`Firebase ${r.status}: ${await r.text()}`);
+  const text = await r.text();
+  return { ok: r.ok, status: r.status, text };
 }
 async function loadCycles(supabase: ReturnType<typeof createClient>) {
   const primary = await supabase
@@ -92,26 +93,21 @@ function addMilestoneNotices(
 ) {
   const currentDay = relationshipDayNumber(today);
   if (currentDay <= 0) return;
-
-  const isMilestone = currentDay % 100 === 0;
-  if (!isMilestone && !force) return;
-
-  const nextMilestone = isMilestone
-    ? currentDay + 100
-    : Math.ceil(currentDay / 100) * 100;
+  const nextMilestone = Math.ceil(currentDay / 100) * 100;
+  const daysAway = nextMilestone - currentDay;
+  const reminderDays = new Set([14, 7, 3, 1, 0]);
+  if (!force && !reminderDays.has(daysAway)) return;
 
   for (const owner of OWNERS) {
     notices.push({
       owner,
-      type: isMilestone
-        ? `relationship_milestone_${currentDay}`
-        : `relationship_milestone_test_${today}`,
-      title: isMilestone
-        ? `❤️ 今天是在一起第 ${currentDay} 天！`
-        : `🧪 里程碑測試｜今天第 ${currentDay} 天`,
-      body: isMilestone
-        ? `從 2026/1/9 開始，你們已經一起走過 ${currentDay} 天了。下一站是第 ${nextMilestone} 天。`
-        : `距離第 ${nextMilestone} 天還有 ${nextMilestone - currentDay} 天。`,
+      type: force ? `relationship_milestone_test_${today}` : `relationship_milestone_${nextMilestone}_${daysAway}`,
+      title: daysAway === 0
+        ? `❤️ 今天是在一起第 ${nextMilestone} 天！`
+        : `❤️ 第 ${nextMilestone} 天倒數 ${daysAway} 天`,
+      body: daysAway === 0
+        ? `從 2026/1/9 開始，你們已經一起走過 ${nextMilestone} 天了。`
+        : `再 ${daysAway} 天就是在一起第 ${nextMilestone} 天，記得一起留下一個小小紀念。`,
       target: "home",
     });
   }
@@ -180,17 +176,34 @@ function qixiDateForYear(year: number) {
   return null;
 }
 
+type SpecialEventKind = "birthday" | "anniversary" | "valentine" | "general";
+
+function reminderDaysForEvent(kind: SpecialEventKind) {
+  if (kind === "birthday" || kind === "anniversary") return new Set([60, 30, 21, 14, 7, 3, 1, 0]);
+  if (kind === "valentine") return new Set([21, 14, 7, 3, 1, 0]);
+  return new Set([30, 14, 7, 3, 1, 0]);
+}
+
+function eventReminderBody(name: string, kind: SpecialEventKind, daysAway: number) {
+  if (daysAway === 0) return `今天是${name}，記得好好一起過這一天。`;
+  if (kind === "birthday") return `距離${name}還有 ${daysAway} 天，可以開始想今年要怎麼慶祝、準備小驚喜。`;
+  if (kind === "anniversary") return `距離${name}還有 ${daysAway} 天，可以慢慢想今年想一起留下什麼回憶。`;
+  if (kind === "valentine") return `距離${name}還有 ${daysAway} 天，今年要約會、吃飯，還是在家黏在一起？`;
+  return `距離${name}還有 ${daysAway} 天，可以開始安排一下今年想怎麼過。`;
+}
+
 function specialEventOccurrences(today: string) {
   const year = Number(today.slice(0, 4));
   const fixed = [
-    { id: "anniversary", name: "交往週年", month: 1, day: 9, emoji: "❤️" },
-    { id: "wayne-birthday", name: "懷寶生日", month: 1, day: 21, emoji: "🎂" },
-    { id: "valentine", name: "西洋情人節", month: 2, day: 14, emoji: "💝" },
-    { id: "white-day", name: "白色情人節", month: 3, day: 14, emoji: "🤍" },
-    { id: "shun-birthday", name: "小舜生日", month: 10, day: 11, emoji: "🎂" },
-    { id: "christmas", name: "聖誕節", month: 12, day: 25, emoji: "🎄" },
+    { id: "anniversary", name: "交往週年", month: 1, day: 9, emoji: "❤️", kind: "anniversary" as SpecialEventKind },
+    { id: "wayne-birthday", name: "懷寶生日", month: 1, day: 21, emoji: "🎂", kind: "birthday" as SpecialEventKind },
+    { id: "valentine", name: "西洋情人節", month: 2, day: 14, emoji: "💝", kind: "valentine" as SpecialEventKind },
+    { id: "white-day", name: "白色情人節", month: 3, day: 14, emoji: "🤍", kind: "valentine" as SpecialEventKind },
+    { id: "kapi-birthday", name: "卡皮生日", month: 4, day: 19, emoji: "🦎", kind: "birthday" as SpecialEventKind },
+    { id: "shun-birthday", name: "小舜生日", month: 10, day: 11, emoji: "🎂", kind: "birthday" as SpecialEventKind },
+    { id: "christmas", name: "聖誕節", month: 12, day: 25, emoji: "🎄", kind: "general" as SpecialEventKind },
   ];
-  const rows: Array<{ id: string; name: string; date: string; emoji: string }> = [];
+  const rows: Array<{ id: string; name: string; date: string; emoji: string; kind: SpecialEventKind }> = [];
   for (const eventYear of [year, year + 1]) {
     for (const event of fixed) {
       rows.push({
@@ -199,7 +212,7 @@ function specialEventOccurrences(today: string) {
       });
     }
     const qixi = qixiDateForYear(eventYear);
-    if (qixi) rows.push({ id: "qixi", name: "七夕情人節", date: qixi, emoji: "🌌" });
+    if (qixi) rows.push({ id: "qixi", name: "七夕情人節", date: qixi, emoji: "🌌", kind: "valentine" });
   }
   return rows.filter((event) => dayDiff(event.date, today) >= 0).sort((a, b) => a.date.localeCompare(b.date));
 }
@@ -347,10 +360,9 @@ Deno.serve(async (req) => {
 
 
     if (mode === "special_event") {
-      const reminderDays = new Set([30, 21, 14, 7, 3, 1, 0]);
-
       for (const event of specialEventOccurrences(today)) {
         const daysAway = dayDiff(event.date, today);
+        const reminderDays = reminderDaysForEvent(event.kind);
         if (!force && !reminderDays.has(daysAway)) continue;
 
         for (const owner of OWNERS) {
@@ -360,9 +372,7 @@ Deno.serve(async (req) => {
             title: daysAway === 0
               ? `${event.emoji} 今天是${event.name}！`
               : `${event.emoji} ${event.name}倒數 ${daysAway} 天`,
-            body: daysAway === 0
-              ? "今天是值得好好記住與慶祝的日子。"
-              : `距離 ${event.name} 還有 ${daysAway} 天，可以開始準備驚喜與行程了。`,
+            body: eventReminderBody(event.name, event.kind, daysAway),
             target: "home",
           });
         }
@@ -436,11 +446,28 @@ Deno.serve(async (req) => {
 
       let sent = 0;
       for (const device of devices) {
-        await sendPush(projectId, accessToken, device.fcm_token, notice.title, notice.body, notice.target);
-        sent++;
+        const push = await sendPush(projectId, accessToken, device.fcm_token, notice.title, notice.body, notice.target);
+        if (push.ok) {
+          sent++;
+          continue;
+        }
+
+        const isStaleToken = push.status === 404 && /UNREGISTERED|registration token|not found/i.test(push.text);
+        if (isStaleToken) {
+          const { error: disableError } = await supabase
+            .from("push_subscriptions")
+            .update({ enabled: false })
+            .eq("space_id", SPACE_ID)
+            .eq("fcm_token", device.fcm_token);
+          if (disableError) console.warn("disable stale push token failed", disableError);
+          results.push({ owner: notice.owner, skipped: "已停用失效裝置 Token", status: push.status });
+          continue;
+        }
+
+        results.push({ owner: notice.owner, pushError: `Firebase ${push.status}`, detail: push.text.slice(0, 300) });
       }
 
-      if (sent) {
+      if (sent && !force) {
         const { error } = await supabase
           .from("notification_logs")
           .upsert({

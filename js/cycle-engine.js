@@ -1,6 +1,6 @@
 
 const PILL_CYCLE_DAYS = 21;
-/* Our Memories V10.7.6 — Period Backdate Fix */
+/* Our Memories V10.8.0 — Period Backdate Fix */
 const PERIOD_CYCLE_LOCAL_KEY = 'ourMemories.periodCycles.v10.2';
 const PILL_CYCLE_LOCAL_KEY = 'ourMemories.pillCycles.v10.5.2';
 const PERIOD_CYCLE_MAX_OPEN_DAYS = 14;
@@ -519,21 +519,66 @@ async function startCycleFromUI(){
   openPeriodStartModal();
 }
 
+function openPeriodEndModal(){
+  const active = window.__cycleEngineLastState?.active || null;
+  if(!active){ toast('目前沒有進行中的經期。'); return; }
+  const modal = document.createElement('div');
+  modal.className = 'cycle-modal-backdrop';
+  modal.id = 'periodEndModal';
+  modal.innerHTML = `
+    <div class="cycle-modal" role="dialog" aria-modal="true" aria-labelledby="periodEndModalTitle">
+      <button type="button" class="cycle-modal-close" aria-label="關閉">×</button>
+      <div class="cycle-modal-icon">✅</div>
+      <h3 id="periodEndModalTitle">登記本次經期結束日</h3>
+      <p>如果今天才確認昨天已經完全結束，可以直接把昨天設成最後一天，不會多算一天。</p>
+      <div class="period-date-quick-actions">
+        <button type="button" data-period-end-date="yesterday">昨天</button>
+        <button type="button" data-period-end-date="today">今天</button>
+      </div>
+      <label class="cycle-modal-field">
+        <span>實際最後一天</span>
+        <input id="periodEndModalDate" type="date" value="${todayISO()}" min="${active.start}" max="${todayISO()}">
+      </label>
+      <small class="cycle-modal-note">可回溯到本次經期 Day 1；不能早於開始日，也不能選未來日期。</small>
+      <div class="cycle-modal-actions">
+        <button type="button" class="ghost-inline" data-period-end-action="cancel">取消</button>
+        <button type="button" data-period-end-action="save">確認結束經期</button>
+      </div>
+    </div>`;
+  document.body.appendChild(modal);
+  const input = modal.querySelector('#periodEndModalDate');
+  const close = ()=>modal.remove();
+  modal.querySelector('.cycle-modal-close')?.addEventListener('click', close);
+  modal.querySelector('[data-period-end-action="cancel"]')?.addEventListener('click', close);
+  modal.addEventListener('click', e=>{ if(e.target === modal) close(); });
+  modal.querySelector('[data-period-end-date="today"]')?.addEventListener('click', ()=>{ input.value=todayISO(); });
+  modal.querySelector('[data-period-end-date="yesterday"]')?.addEventListener('click', ()=>{
+    const yesterday=addDaysISO(todayISO(),-1);
+    input.value = dayDiff(yesterday, active.start) >= 0 ? yesterday : active.start;
+  });
+  modal.querySelector('[data-period-end-action="save"]')?.addEventListener('click', async e=>{
+    const button=e.currentTarget;
+    const date=input.value;
+    button.disabled=true; button.textContent='儲存中…';
+    try{
+      if(!date) throw new Error('請選擇經期最後一天。');
+      if(dayDiff(date, active.start)<0) throw new Error('結束日不能早於開始日。');
+      if(dayDiff(todayISO(), date)<0) throw new Error('結束日不能選未來日期。');
+      await endPeriodCycle(date);
+      toast(`本次經期已結束於 ${fmt(date)}`);
+      close();
+      await renderPeriod();
+      await renderDashboard();
+    }catch(err){
+      console.error('end cycle failed',err);
+      toast(err?.message || '無法結束經期');
+      button.disabled=false; button.textContent='確認結束經期';
+    }
+  });
+}
+
 async function endCycleFromUI(){
-  const date = $('#periodLogDate')?.value || todayISO();
-  const button = $('#periodCycleEndBtn');
-  if(button){ button.disabled = true; button.textContent = '結束中…'; }
-  try{
-    await endPeriodCycle(date);
-    toast(`本次經期已結束於 ${fmt(date)}`);
-    await renderPeriod();
-    await renderDashboard();
-  }catch(e){
-    console.error('end cycle failed', e);
-    toast(e?.message || '無法結束經期');
-  }finally{
-    if(button){ button.disabled = false; button.textContent = '✅ 今天經期結束'; }
-  }
+  openPeriodEndModal();
 }
 
 // Override: daily logs are attached to the active cycle and never create a new Day 1.
@@ -825,7 +870,7 @@ async function renderPeriod(){
 
         <p class="cycle-overview-note">
           ${state.active
-            ? (alertActive ? warningText : '本次經期仍在進行中，直到你按下「今天經期結束」。')
+            ? (alertActive ? warningText : '本次經期仍在進行中；確認最後一天後，可用「登記經期結束日」回溯補登。')
             : '目前沒有進行中的經期。開始後，每日紀錄都會歸在同一個週期。'}
         </p>
 

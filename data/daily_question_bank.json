@@ -1,962 +1,3362 @@
 [
   {
-    "id": "DQ-0001",
-    "question": "最近有哪一首歌讓你想到對方？為什麼？",
+    "id": "V1080-Q0001",
+    "question": "關於「最近最想一起重看的作品」，你的答案是什麼？也猜猜對方會怎麼答。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最近最想一起重看的作品"
   },
   {
-    "id": "DQ-0002",
-    "question": "如果要交換一個興趣一週，你最想體驗對方的哪個興趣？",
+    "id": "V1080-Q0002",
+    "question": "今天來聊「最近最想一起重看的作品」：先各自回答，再看看你們想到的是不是同一件事。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最近最想一起重看的作品"
   },
   {
-    "id": "DQ-0003",
-    "question": "最近哪個作品最想拉著對方一起看？",
+    "id": "V1080-Q0003",
+    "question": "默契挑戰｜最近最想一起重看的作品。不要先偷看對方答案，寫完再揭曉。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最近最想一起重看的作品"
   },
   {
-    "id": "DQ-0004",
-    "question": "如果你們要一起學一個新技能，你會選什麼？",
+    "id": "V1080-Q0004",
+    "question": "關於「最近最想分享給對方的一首歌」，你的答案是什麼？也猜猜對方會怎麼答。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最近最想分享給對方的一首歌"
   },
   {
-    "id": "DQ-0005",
-    "question": "最近有哪件小東西讓你很想買給對方？",
+    "id": "V1080-Q0005",
+    "question": "今天來聊「最近最想分享給對方的一首歌」：先各自回答，再看看你們想到的是不是同一件事。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最近最想分享給對方的一首歌"
   },
   {
-    "id": "DQ-0006",
-    "question": "你最喜歡對方認真聊自己興趣時的哪個樣子？",
+    "id": "V1080-Q0006",
+    "question": "默契挑戰｜最近最想分享給對方的一首歌。不要先偷看對方答案，寫完再揭曉。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最近最想分享給對方的一首歌"
   },
   {
-    "id": "DQ-0007",
-    "question": "如果今晚只能一起聽一張專輯，你會選哪張？",
+    "id": "V1080-Q0007",
+    "question": "關於「最想一起培養的新興趣」，你的答案是什麼？也猜猜對方會怎麼答。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最想一起培養的新興趣"
   },
   {
-    "id": "DQ-0008",
-    "question": "你覺得對方最近可能會迷上什麼新東西？",
+    "id": "V1080-Q0008",
+    "question": "今天來聊「最想一起培養的新興趣」：先各自回答，再看看你們想到的是不是同一件事。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最想一起培養的新興趣"
   },
   {
-    "id": "DQ-0009",
-    "question": "如果要為你們做一份共同歌單，第一首會放什麼？",
+    "id": "V1080-Q0009",
+    "question": "默契挑戰｜最想一起培養的新興趣。不要先偷看對方答案，寫完再揭曉。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最想一起培養的新興趣"
   },
   {
-    "id": "DQ-0010",
-    "question": "哪一種展覽或活動最容易讓你想到對方？",
+    "id": "V1080-Q0010",
+    "question": "關於「最希望對方理解的一個小眾喜好」，你的答案是什麼？也猜猜對方會怎麼答。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最希望對方理解的一個小眾喜好"
   },
   {
-    "id": "DQ-0011",
-    "question": "你最想帶對方認識哪位自己喜歡的創作者？",
+    "id": "V1080-Q0011",
+    "question": "今天來聊「最希望對方理解的一個小眾喜好」：先各自回答，再看看你們想到的是不是同一件事。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最希望對方理解的一個小眾喜好"
   },
   {
-    "id": "DQ-0012",
-    "question": "如果你們一起開一間小店，會賣什麼？",
+    "id": "V1080-Q0012",
+    "question": "默契挑戰｜最希望對方理解的一個小眾喜好。不要先偷看對方答案，寫完再揭曉。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最希望對方理解的一個小眾喜好"
   },
   {
-    "id": "DQ-0013",
-    "question": "最近哪個迷因或影片最想傳給對方？",
+    "id": "V1080-Q0013",
+    "question": "關於「最近最想一起去看的展覽或表演」，你的答案是什麼？也猜猜對方會怎麼答。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最近最想一起去看的展覽或表演"
   },
   {
-    "id": "DQ-0014",
-    "question": "你覺得對方的審美最迷人的地方是什麼？",
+    "id": "V1080-Q0014",
+    "question": "今天來聊「最近最想一起去看的展覽或表演」：先各自回答，再看看你們想到的是不是同一件事。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最近最想一起去看的展覽或表演"
   },
   {
-    "id": "DQ-0015",
-    "question": "如果要替彼此挑一件代表性的收藏，你會選什麼？",
+    "id": "V1080-Q0015",
+    "question": "默契挑戰｜最近最想一起去看的展覽或表演。不要先偷看對方答案，寫完再揭曉。",
     "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "興趣與喜好"
+    "similarity_group": "最近最想一起去看的展覽或表演"
   },
   {
-    "id": "DQ-0016",
-    "question": "你覺得對方一天中最可愛的時刻通常是什麼時候？",
-    "category": "生活習慣",
+    "id": "V1080-Q0016",
+    "question": "關於「如果交換興趣一天最想體驗什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "如果交換興趣一天最想體驗什麼"
   },
   {
-    "id": "DQ-0017",
-    "question": "如果一起住，哪一件家事你最願意固定負責？",
-    "category": "生活習慣",
+    "id": "V1080-Q0017",
+    "question": "今天來聊「如果交換興趣一天最想體驗什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "如果交換興趣一天最想體驗什麼"
   },
   {
-    "id": "DQ-0018",
-    "question": "你希望兩個人每週保留哪一個固定小儀式？",
-    "category": "生活習慣",
+    "id": "V1080-Q0018",
+    "question": "默契挑戰｜如果交換興趣一天最想體驗什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "如果交換興趣一天最想體驗什麼"
   },
   {
-    "id": "DQ-0019",
-    "question": "對方哪個小習慣雖然奇怪但你已經習慣了？",
-    "category": "生活習慣",
+    "id": "V1080-Q0019",
+    "question": "關於「最近最想買但一直沒買的東西」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "最近最想買但一直沒買的東西"
   },
   {
-    "id": "DQ-0020",
-    "question": "你最希望對方在忙碌時仍記得做哪件小事？",
-    "category": "生活習慣",
+    "id": "V1080-Q0020",
+    "question": "今天來聊「最近最想買但一直沒買的東西」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "最近最想買但一直沒買的東西"
   },
   {
-    "id": "DQ-0021",
-    "question": "如果今天一起整理房間，你會先從哪裡開始？",
-    "category": "生活習慣",
+    "id": "V1080-Q0021",
+    "question": "默契挑戰｜最近最想買但一直沒買的東西。不要先偷看對方答案，寫完再揭曉。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "最近最想買但一直沒買的東西"
   },
   {
-    "id": "DQ-0022",
-    "question": "你覺得你們最適合的假日作息是什麼？",
-    "category": "生活習慣",
+    "id": "V1080-Q0022",
+    "question": "關於「童年最喜歡、現在還會喜歡的東西」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "童年最喜歡、現在還會喜歡的東西"
   },
   {
-    "id": "DQ-0023",
-    "question": "哪一個生活用品最能代表對方？",
-    "category": "生活習慣",
+    "id": "V1080-Q0023",
+    "question": "今天來聊「童年最喜歡、現在還會喜歡的東西」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "童年最喜歡、現在還會喜歡的東西"
   },
   {
-    "id": "DQ-0024",
-    "question": "你希望未來的家裡一定要有什麼角落？",
-    "category": "生活習慣",
+    "id": "V1080-Q0024",
+    "question": "默契挑戰｜童年最喜歡、現在還會喜歡的東西。不要先偷看對方答案，寫完再揭曉。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "童年最喜歡、現在還會喜歡的東西"
   },
   {
-    "id": "DQ-0025",
-    "question": "對方做哪件普通小事時最有生活感？",
-    "category": "生活習慣",
+    "id": "V1080-Q0025",
+    "question": "關於「最希望兩個人一起收藏的東西」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "最希望兩個人一起收藏的東西"
   },
   {
-    "id": "DQ-0026",
-    "question": "如果只能保留一個共同生活習慣，你會留哪個？",
-    "category": "生活習慣",
+    "id": "V1080-Q0026",
+    "question": "今天來聊「最希望兩個人一起收藏的東西」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "最希望兩個人一起收藏的東西"
   },
   {
-    "id": "DQ-0027",
-    "question": "你覺得兩個人最容易因為哪件日常小事有摩擦？",
-    "category": "生活習慣",
+    "id": "V1080-Q0027",
+    "question": "默契挑戰｜最希望兩個人一起收藏的東西。不要先偷看對方答案，寫完再揭曉。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "最希望兩個人一起收藏的東西"
   },
   {
-    "id": "DQ-0028",
-    "question": "如果今天交換手機桌布，你會替對方選什麼？",
-    "category": "生活習慣",
+    "id": "V1080-Q0028",
+    "question": "關於「如果一起經營一個興趣帳號會做什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "如果一起經營一個興趣帳號會做什麼"
   },
   {
-    "id": "DQ-0029",
-    "question": "你希望對方怎麼提醒你休息才不會覺得煩？",
-    "category": "生活習慣",
+    "id": "V1080-Q0029",
+    "question": "今天來聊「如果一起經營一個興趣帳號會做什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "如果一起經營一個興趣帳號會做什麼"
   },
   {
-    "id": "DQ-0030",
-    "question": "你最喜歡兩個人一起吃飯時的哪個小細節？",
-    "category": "生活習慣",
+    "id": "V1080-Q0030",
+    "question": "默契挑戰｜如果一起經營一個興趣帳號會做什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "興趣與喜好",
     "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "生活習慣"
+    "similarity_group": "如果一起經營一個興趣帳號會做什麼"
   },
   {
-    "id": "DQ-0031",
-    "question": "你心情不好時，對方做什麼最能讓你安心？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0031",
+    "question": "關於「對方最近最可愛的小習慣」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "對方最近最可愛的小習慣"
   },
   {
-    "id": "DQ-0032",
-    "question": "最近一次感覺被對方接住是什麼時候？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0032",
+    "question": "今天來聊「對方最近最可愛的小習慣」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "對方最近最可愛的小習慣"
   },
   {
-    "id": "DQ-0033",
-    "question": "你最希望對方更常說哪一句話？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0033",
+    "question": "默契挑戰｜對方最近最可愛的小習慣。不要先偷看對方答案，寫完再揭曉。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "對方最近最可愛的小習慣"
   },
   {
-    "id": "DQ-0034",
-    "question": "如果對方今天很累，你會怎麼照顧他／她？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0034",
+    "question": "關於「兩個人最舒服的週末節奏」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "兩個人最舒服的週末節奏"
   },
   {
-    "id": "DQ-0035",
-    "question": "你覺得對方什麼時候最需要抱抱？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0035",
+    "question": "今天來聊「兩個人最舒服的週末節奏」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "兩個人最舒服的週末節奏"
   },
   {
-    "id": "DQ-0036",
-    "question": "吵架後，哪一個動作最能代表願意和好？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0036",
+    "question": "默契挑戰｜兩個人最舒服的週末節奏。不要先偷看對方答案，寫完再揭曉。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "兩個人最舒服的週末節奏"
   },
   {
-    "id": "DQ-0037",
-    "question": "你最感謝對方曾經替你做過的哪件小事？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0037",
+    "question": "關於「最想一起改善的一個生活習慣」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "最想一起改善的一個生活習慣"
   },
   {
-    "id": "DQ-0038",
-    "question": "你希望自己能用什麼方式讓對方更有安全感？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0038",
+    "question": "今天來聊「最想一起改善的一個生活習慣」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "最想一起改善的一個生活習慣"
   },
   {
-    "id": "DQ-0039",
-    "question": "哪一種稱讚最能讓你真的感受到被愛？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0039",
+    "question": "默契挑戰｜最想一起改善的一個生活習慣。不要先偷看對方答案，寫完再揭曉。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "最想一起改善的一個生活習慣"
   },
   {
-    "id": "DQ-0040",
-    "question": "你覺得對方被誤解時最需要你怎麼做？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0040",
+    "question": "關於「如果今天提早下班最想一起做什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "如果今天提早下班最想一起做什麼"
   },
   {
-    "id": "DQ-0041",
-    "question": "如果只能送對方一張「今天可以放心」卡，你會寫什麼？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0041",
+    "question": "今天來聊「如果今天提早下班最想一起做什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "如果今天提早下班最想一起做什麼"
   },
   {
-    "id": "DQ-0042",
-    "question": "你最希望兩個人在低潮時遵守哪一條約定？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0042",
+    "question": "默契挑戰｜如果今天提早下班最想一起做什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "如果今天提早下班最想一起做什麼"
   },
   {
-    "id": "DQ-0043",
-    "question": "最近哪個瞬間讓你覺得你們是一隊的？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0043",
+    "question": "關於「最喜歡一起完成的家事」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "最喜歡一起完成的家事"
   },
   {
-    "id": "DQ-0044",
-    "question": "當對方想哭時，你覺得陪伴和解決問題哪個更重要？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0044",
+    "question": "今天來聊「最喜歡一起完成的家事」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "最喜歡一起完成的家事"
   },
   {
-    "id": "DQ-0045",
-    "question": "你希望對方如何分辨你是真的生氣還是只是累了？",
-    "category": "感情與照顧",
-    "introduced_month": "2026-08",
+    "id": "V1080-Q0045",
+    "question": "默契挑戰｜最喜歡一起完成的家事。不要先偷看對方答案，寫完再揭曉。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "感情與照顧"
+    "similarity_group": "最喜歡一起完成的家事"
   },
   {
-    "id": "DQ-0046",
-    "question": "你覺得一段關係裡最重要的承諾是什麼？",
+    "id": "V1080-Q0046",
+    "question": "關於「最容易讓你覺得「我們真的很像家人」的瞬間」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最容易讓你覺得「我們真的很像家人」的瞬間"
+  },
+  {
+    "id": "V1080-Q0047",
+    "question": "今天來聊「最容易讓你覺得「我們真的很像家人」的瞬間」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最容易讓你覺得「我們真的很像家人」的瞬間"
+  },
+  {
+    "id": "V1080-Q0048",
+    "question": "默契挑戰｜最容易讓你覺得「我們真的很像家人」的瞬間。不要先偷看對方答案，寫完再揭曉。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最容易讓你覺得「我們真的很像家人」的瞬間"
+  },
+  {
+    "id": "V1080-Q0049",
+    "question": "關於「最近最常一起做卻不會膩的事」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近最常一起做卻不會膩的事"
+  },
+  {
+    "id": "V1080-Q0050",
+    "question": "今天來聊「最近最常一起做卻不會膩的事」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近最常一起做卻不會膩的事"
+  },
+  {
+    "id": "V1080-Q0051",
+    "question": "默契挑戰｜最近最常一起做卻不會膩的事。不要先偷看對方答案，寫完再揭曉。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近最常一起做卻不會膩的事"
+  },
+  {
+    "id": "V1080-Q0052",
+    "question": "關於「最想固定成每週儀式的一件事」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想固定成每週儀式的一件事"
+  },
+  {
+    "id": "V1080-Q0053",
+    "question": "今天來聊「最想固定成每週儀式的一件事」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想固定成每週儀式的一件事"
+  },
+  {
+    "id": "V1080-Q0054",
+    "question": "默契挑戰｜最想固定成每週儀式的一件事。不要先偷看對方答案，寫完再揭曉。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想固定成每週儀式的一件事"
+  },
+  {
+    "id": "V1080-Q0055",
+    "question": "關於「如果今天只能待在家最想怎麼過」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果今天只能待在家最想怎麼過"
+  },
+  {
+    "id": "V1080-Q0056",
+    "question": "今天來聊「如果今天只能待在家最想怎麼過」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果今天只能待在家最想怎麼過"
+  },
+  {
+    "id": "V1080-Q0057",
+    "question": "默契挑戰｜如果今天只能待在家最想怎麼過。不要先偷看對方答案，寫完再揭曉。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果今天只能待在家最想怎麼過"
+  },
+  {
+    "id": "V1080-Q0058",
+    "question": "關於「對方哪個生活小動作你最熟悉」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方哪個生活小動作你最熟悉"
+  },
+  {
+    "id": "V1080-Q0059",
+    "question": "今天來聊「對方哪個生活小動作你最熟悉」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方哪個生活小動作你最熟悉"
+  },
+  {
+    "id": "V1080-Q0060",
+    "question": "默契挑戰｜對方哪個生活小動作你最熟悉。不要先偷看對方答案，寫完再揭曉。",
+    "category": "日常生活",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方哪個生活小動作你最熟悉"
+  },
+  {
+    "id": "V1080-Q0061",
+    "question": "關於「現在最想安排的一場約會」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "現在最想安排的一場約會"
+  },
+  {
+    "id": "V1080-Q0062",
+    "question": "今天來聊「現在最想安排的一場約會」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "現在最想安排的一場約會"
+  },
+  {
+    "id": "V1080-Q0063",
+    "question": "默契挑戰｜現在最想安排的一場約會。不要先偷看對方答案，寫完再揭曉。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "現在最想安排的一場約會"
+  },
+  {
+    "id": "V1080-Q0064",
+    "question": "關於「最想再去一次的約會地點」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想再去一次的約會地點"
+  },
+  {
+    "id": "V1080-Q0065",
+    "question": "今天來聊「最想再去一次的約會地點」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想再去一次的約會地點"
+  },
+  {
+    "id": "V1080-Q0066",
+    "question": "默契挑戰｜最想再去一次的約會地點。不要先偷看對方答案，寫完再揭曉。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想再去一次的約會地點"
+  },
+  {
+    "id": "V1080-Q0067",
+    "question": "關於「兩天一夜最想去哪裡」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "兩天一夜最想去哪裡"
+  },
+  {
+    "id": "V1080-Q0068",
+    "question": "今天來聊「兩天一夜最想去哪裡」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "兩天一夜最想去哪裡"
+  },
+  {
+    "id": "V1080-Q0069",
+    "question": "默契挑戰｜兩天一夜最想去哪裡。不要先偷看對方答案，寫完再揭曉。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "兩天一夜最想去哪裡"
+  },
+  {
+    "id": "V1080-Q0070",
+    "question": "關於「雨天最理想的約會方式」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "雨天最理想的約會方式"
+  },
+  {
+    "id": "V1080-Q0071",
+    "question": "今天來聊「雨天最理想的約會方式」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "雨天最理想的約會方式"
+  },
+  {
+    "id": "V1080-Q0072",
+    "question": "默契挑戰｜雨天最理想的約會方式。不要先偷看對方答案，寫完再揭曉。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "雨天最理想的約會方式"
+  },
+  {
+    "id": "V1080-Q0073",
+    "question": "關於「預算只有五百元會怎麼約會」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "預算只有五百元會怎麼約會"
+  },
+  {
+    "id": "V1080-Q0074",
+    "question": "今天來聊「預算只有五百元會怎麼約會」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "預算只有五百元會怎麼約會"
+  },
+  {
+    "id": "V1080-Q0075",
+    "question": "默契挑戰｜預算只有五百元會怎麼約會。不要先偷看對方答案，寫完再揭曉。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "預算只有五百元會怎麼約會"
+  },
+  {
+    "id": "V1080-Q0076",
+    "question": "關於「如果凌晨突然想出門會去哪裡」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果凌晨突然想出門會去哪裡"
+  },
+  {
+    "id": "V1080-Q0077",
+    "question": "今天來聊「如果凌晨突然想出門會去哪裡」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果凌晨突然想出門會去哪裡"
+  },
+  {
+    "id": "V1080-Q0078",
+    "question": "默契挑戰｜如果凌晨突然想出門會去哪裡。不要先偷看對方答案，寫完再揭曉。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果凌晨突然想出門會去哪裡"
+  },
+  {
+    "id": "V1080-Q0079",
+    "question": "關於「最想一起完成的季節限定行程」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起完成的季節限定行程"
+  },
+  {
+    "id": "V1080-Q0080",
+    "question": "今天來聊「最想一起完成的季節限定行程」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起完成的季節限定行程"
+  },
+  {
+    "id": "V1080-Q0081",
+    "question": "默契挑戰｜最想一起完成的季節限定行程。不要先偷看對方答案，寫完再揭曉。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起完成的季節限定行程"
+  },
+  {
+    "id": "V1080-Q0082",
+    "question": "關於「最適合你們的約會時間是白天還是晚上」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最適合你們的約會時間是白天還是晚上"
+  },
+  {
+    "id": "V1080-Q0083",
+    "question": "今天來聊「最適合你們的約會時間是白天還是晚上」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最適合你們的約會時間是白天還是晚上"
+  },
+  {
+    "id": "V1080-Q0084",
+    "question": "默契挑戰｜最適合你們的約會時間是白天還是晚上。不要先偷看對方答案，寫完再揭曉。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最適合你們的約會時間是白天還是晚上"
+  },
+  {
+    "id": "V1080-Q0085",
+    "question": "關於「最想一起拍哪種主題的照片」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起拍哪種主題的照片"
+  },
+  {
+    "id": "V1080-Q0086",
+    "question": "今天來聊「最想一起拍哪種主題的照片」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起拍哪種主題的照片"
+  },
+  {
+    "id": "V1080-Q0087",
+    "question": "默契挑戰｜最想一起拍哪種主題的照片。不要先偷看對方答案，寫完再揭曉。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起拍哪種主題的照片"
+  },
+  {
+    "id": "V1080-Q0088",
+    "question": "關於「如果今天不用排隊最想去什麼地方」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果今天不用排隊最想去什麼地方"
+  },
+  {
+    "id": "V1080-Q0089",
+    "question": "今天來聊「如果今天不用排隊最想去什麼地方」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果今天不用排隊最想去什麼地方"
+  },
+  {
+    "id": "V1080-Q0090",
+    "question": "默契挑戰｜如果今天不用排隊最想去什麼地方。不要先偷看對方答案，寫完再揭曉。",
+    "category": "約會與出遊",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果今天不用排隊最想去什麼地方"
+  },
+  {
+    "id": "V1080-Q0091",
+    "question": "關於「最近最想一起吃的一餐」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近最想一起吃的一餐"
+  },
+  {
+    "id": "V1080-Q0092",
+    "question": "今天來聊「最近最想一起吃的一餐」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近最想一起吃的一餐"
+  },
+  {
+    "id": "V1080-Q0093",
+    "question": "默契挑戰｜最近最想一起吃的一餐。不要先偷看對方答案，寫完再揭曉。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近最想一起吃的一餐"
+  },
+  {
+    "id": "V1080-Q0094",
+    "question": "關於「對方最容易被哪種食物哄好」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最容易被哪種食物哄好"
+  },
+  {
+    "id": "V1080-Q0095",
+    "question": "今天來聊「對方最容易被哪種食物哄好」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最容易被哪種食物哄好"
+  },
+  {
+    "id": "V1080-Q0096",
+    "question": "默契挑戰｜對方最容易被哪種食物哄好。不要先偷看對方答案，寫完再揭曉。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最容易被哪種食物哄好"
+  },
+  {
+    "id": "V1080-Q0097",
+    "question": "關於「最想一起學做的一道料理」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起學做的一道料理"
+  },
+  {
+    "id": "V1080-Q0098",
+    "question": "今天來聊「最想一起學做的一道料理」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起學做的一道料理"
+  },
+  {
+    "id": "V1080-Q0099",
+    "question": "默契挑戰｜最想一起學做的一道料理。不要先偷看對方答案，寫完再揭曉。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起學做的一道料理"
+  },
+  {
+    "id": "V1080-Q0100",
+    "question": "關於「兩個人最有共同回憶的一種食物」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "兩個人最有共同回憶的一種食物"
+  },
+  {
+    "id": "V1080-Q0101",
+    "question": "今天來聊「兩個人最有共同回憶的一種食物」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "兩個人最有共同回憶的一種食物"
+  },
+  {
+    "id": "V1080-Q0102",
+    "question": "默契挑戰｜兩個人最有共同回憶的一種食物。不要先偷看對方答案，寫完再揭曉。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "兩個人最有共同回憶的一種食物"
+  },
+  {
+    "id": "V1080-Q0103",
+    "question": "關於「如果只能點一道宵夜會選什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果只能點一道宵夜會選什麼"
+  },
+  {
+    "id": "V1080-Q0104",
+    "question": "今天來聊「如果只能點一道宵夜會選什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果只能點一道宵夜會選什麼"
+  },
+  {
+    "id": "V1080-Q0105",
+    "question": "默契挑戰｜如果只能點一道宵夜會選什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果只能點一道宵夜會選什麼"
+  },
+  {
+    "id": "V1080-Q0106",
+    "question": "關於「最希望對方記住你的哪個飲食偏好」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望對方記住你的哪個飲食偏好"
+  },
+  {
+    "id": "V1080-Q0107",
+    "question": "今天來聊「最希望對方記住你的哪個飲食偏好」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望對方記住你的哪個飲食偏好"
+  },
+  {
+    "id": "V1080-Q0108",
+    "question": "默契挑戰｜最希望對方記住你的哪個飲食偏好。不要先偷看對方答案，寫完再揭曉。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望對方記住你的哪個飲食偏好"
+  },
+  {
+    "id": "V1080-Q0109",
+    "question": "關於「最想帶對方去吃的家鄉味」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想帶對方去吃的家鄉味"
+  },
+  {
+    "id": "V1080-Q0110",
+    "question": "今天來聊「最想帶對方去吃的家鄉味」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想帶對方去吃的家鄉味"
+  },
+  {
+    "id": "V1080-Q0111",
+    "question": "默契挑戰｜最想帶對方去吃的家鄉味。不要先偷看對方答案，寫完再揭曉。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想帶對方去吃的家鄉味"
+  },
+  {
+    "id": "V1080-Q0112",
+    "question": "關於「最想一起挑戰但還沒吃過的食物」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起挑戰但還沒吃過的食物"
+  },
+  {
+    "id": "V1080-Q0113",
+    "question": "今天來聊「最想一起挑戰但還沒吃過的食物」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起挑戰但還沒吃過的食物"
+  },
+  {
+    "id": "V1080-Q0114",
+    "question": "默契挑戰｜最想一起挑戰但還沒吃過的食物。不要先偷看對方答案，寫完再揭曉。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起挑戰但還沒吃過的食物"
+  },
+  {
+    "id": "V1080-Q0115",
+    "question": "關於「如果開一家兩人的店會賣什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果開一家兩人的店會賣什麼"
+  },
+  {
+    "id": "V1080-Q0116",
+    "question": "今天來聊「如果開一家兩人的店會賣什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果開一家兩人的店會賣什麼"
+  },
+  {
+    "id": "V1080-Q0117",
+    "question": "默契挑戰｜如果開一家兩人的店會賣什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果開一家兩人的店會賣什麼"
+  },
+  {
+    "id": "V1080-Q0118",
+    "question": "關於「最能代表你們關係的一道菜」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能代表你們關係的一道菜"
+  },
+  {
+    "id": "V1080-Q0119",
+    "question": "今天來聊「最能代表你們關係的一道菜」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能代表你們關係的一道菜"
+  },
+  {
+    "id": "V1080-Q0120",
+    "question": "默契挑戰｜最能代表你們關係的一道菜。不要先偷看對方答案，寫完再揭曉。",
+    "category": "食物與口味",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能代表你們關係的一道菜"
+  },
+  {
+    "id": "V1080-Q0121",
+    "question": "關於「最想回去重過一次的一天」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想回去重過一次的一天"
+  },
+  {
+    "id": "V1080-Q0122",
+    "question": "今天來聊「最想回去重過一次的一天」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想回去重過一次的一天"
+  },
+  {
+    "id": "V1080-Q0123",
+    "question": "默契挑戰｜最想回去重過一次的一天。不要先偷看對方答案，寫完再揭曉。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想回去重過一次的一天"
+  },
+  {
+    "id": "V1080-Q0124",
+    "question": "關於「第一次見面時最記得什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "第一次見面時最記得什麼"
+  },
+  {
+    "id": "V1080-Q0125",
+    "question": "今天來聊「第一次見面時最記得什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "第一次見面時最記得什麼"
+  },
+  {
+    "id": "V1080-Q0126",
+    "question": "默契挑戰｜第一次見面時最記得什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "第一次見面時最記得什麼"
+  },
+  {
+    "id": "V1080-Q0127",
+    "question": "關於「最近半年最意外的快樂回憶」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近半年最意外的快樂回憶"
+  },
+  {
+    "id": "V1080-Q0128",
+    "question": "今天來聊「最近半年最意外的快樂回憶」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近半年最意外的快樂回憶"
+  },
+  {
+    "id": "V1080-Q0129",
+    "question": "默契挑戰｜最近半年最意外的快樂回憶。不要先偷看對方答案，寫完再揭曉。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近半年最意外的快樂回憶"
+  },
+  {
+    "id": "V1080-Q0130",
+    "question": "關於「哪張合照最能代表現在的你們」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "哪張合照最能代表現在的你們"
+  },
+  {
+    "id": "V1080-Q0131",
+    "question": "今天來聊「哪張合照最能代表現在的你們」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "哪張合照最能代表現在的你們"
+  },
+  {
+    "id": "V1080-Q0132",
+    "question": "默契挑戰｜哪張合照最能代表現在的你們。不要先偷看對方答案，寫完再揭曉。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "哪張合照最能代表現在的你們"
+  },
+  {
+    "id": "V1080-Q0133",
+    "question": "關於「有哪個小事件當時普通、現在卻很珍惜」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "有哪個小事件當時普通、現在卻很珍惜"
+  },
+  {
+    "id": "V1080-Q0134",
+    "question": "今天來聊「有哪個小事件當時普通、現在卻很珍惜」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "有哪個小事件當時普通、現在卻很珍惜"
+  },
+  {
+    "id": "V1080-Q0135",
+    "question": "默契挑戰｜有哪個小事件當時普通、現在卻很珍惜。不要先偷看對方答案，寫完再揭曉。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "有哪個小事件當時普通、現在卻很珍惜"
+  },
+  {
+    "id": "V1080-Q0136",
+    "question": "關於「最想寫進兩人年鑑的一件事」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想寫進兩人年鑑的一件事"
+  },
+  {
+    "id": "V1080-Q0137",
+    "question": "今天來聊「最想寫進兩人年鑑的一件事」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想寫進兩人年鑑的一件事"
+  },
+  {
+    "id": "V1080-Q0138",
+    "question": "默契挑戰｜最想寫進兩人年鑑的一件事。不要先偷看對方答案，寫完再揭曉。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想寫進兩人年鑑的一件事"
+  },
+  {
+    "id": "V1080-Q0139",
+    "question": "關於「最難忘的一次笑到停不下來」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最難忘的一次笑到停不下來"
+  },
+  {
+    "id": "V1080-Q0140",
+    "question": "今天來聊「最難忘的一次笑到停不下來」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最難忘的一次笑到停不下來"
+  },
+  {
+    "id": "V1080-Q0141",
+    "question": "默契挑戰｜最難忘的一次笑到停不下來。不要先偷看對方答案，寫完再揭曉。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最難忘的一次笑到停不下來"
+  },
+  {
+    "id": "V1080-Q0142",
+    "question": "關於「最想保留到老了還會講的故事」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想保留到老了還會講的故事"
+  },
+  {
+    "id": "V1080-Q0143",
+    "question": "今天來聊「最想保留到老了還會講的故事」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想保留到老了還會講的故事"
+  },
+  {
+    "id": "V1080-Q0144",
+    "question": "默契挑戰｜最想保留到老了還會講的故事。不要先偷看對方答案，寫完再揭曉。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想保留到老了還會講的故事"
+  },
+  {
+    "id": "V1080-Q0145",
+    "question": "關於「哪一次旅行最像真正的冒險」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "哪一次旅行最像真正的冒險"
+  },
+  {
+    "id": "V1080-Q0146",
+    "question": "今天來聊「哪一次旅行最像真正的冒險」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "哪一次旅行最像真正的冒險"
+  },
+  {
+    "id": "V1080-Q0147",
+    "question": "默契挑戰｜哪一次旅行最像真正的冒險。不要先偷看對方答案，寫完再揭曉。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "哪一次旅行最像真正的冒險"
+  },
+  {
+    "id": "V1080-Q0148",
+    "question": "關於「最近一次覺得「還好有你」是什麼時候」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近一次覺得「還好有你」是什麼時候"
+  },
+  {
+    "id": "V1080-Q0149",
+    "question": "今天來聊「最近一次覺得「還好有你」是什麼時候」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近一次覺得「還好有你」是什麼時候"
+  },
+  {
+    "id": "V1080-Q0150",
+    "question": "默契挑戰｜最近一次覺得「還好有你」是什麼時候。不要先偷看對方答案，寫完再揭曉。",
+    "category": "回憶",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近一次覺得「還好有你」是什麼時候"
+  },
+  {
+    "id": "V1080-Q0151",
+    "question": "關於「什麼時候最容易感覺被對方愛著」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼時候最容易感覺被對方愛著"
+  },
+  {
+    "id": "V1080-Q0152",
+    "question": "今天來聊「什麼時候最容易感覺被對方愛著」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼時候最容易感覺被對方愛著"
+  },
+  {
+    "id": "V1080-Q0153",
+    "question": "默契挑戰｜什麼時候最容易感覺被對方愛著。不要先偷看對方答案，寫完再揭曉。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼時候最容易感覺被對方愛著"
+  },
+  {
+    "id": "V1080-Q0154",
+    "question": "關於「最喜歡對方主動做的哪種親密小動作」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最喜歡對方主動做的哪種親密小動作"
+  },
+  {
+    "id": "V1080-Q0155",
+    "question": "今天來聊「最喜歡對方主動做的哪種親密小動作」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最喜歡對方主動做的哪種親密小動作"
+  },
+  {
+    "id": "V1080-Q0156",
+    "question": "默契挑戰｜最喜歡對方主動做的哪種親密小動作。不要先偷看對方答案，寫完再揭曉。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最喜歡對方主動做的哪種親密小動作"
+  },
+  {
+    "id": "V1080-Q0157",
+    "question": "關於「最喜歡被怎麼抱」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最喜歡被怎麼抱"
+  },
+  {
+    "id": "V1080-Q0158",
+    "question": "今天來聊「最喜歡被怎麼抱」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最喜歡被怎麼抱"
+  },
+  {
+    "id": "V1080-Q0159",
+    "question": "默契挑戰｜最喜歡被怎麼抱。不要先偷看對方答案，寫完再揭曉。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最喜歡被怎麼抱"
+  },
+  {
+    "id": "V1080-Q0160",
+    "question": "關於「最能讓你心軟的一句話」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能讓你心軟的一句話"
+  },
+  {
+    "id": "V1080-Q0161",
+    "question": "今天來聊「最能讓你心軟的一句話」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能讓你心軟的一句話"
+  },
+  {
+    "id": "V1080-Q0162",
+    "question": "默契挑戰｜最能讓你心軟的一句話。不要先偷看對方答案，寫完再揭曉。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能讓你心軟的一句話"
+  },
+  {
+    "id": "V1080-Q0163",
+    "question": "關於「哪種陪伴最有安全感」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "哪種陪伴最有安全感"
+  },
+  {
+    "id": "V1080-Q0164",
+    "question": "今天來聊「哪種陪伴最有安全感」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "哪種陪伴最有安全感"
+  },
+  {
+    "id": "V1080-Q0165",
+    "question": "默契挑戰｜哪種陪伴最有安全感。不要先偷看對方答案，寫完再揭曉。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "哪種陪伴最有安全感"
+  },
+  {
+    "id": "V1080-Q0166",
+    "question": "關於「最喜歡兩個人獨處時的哪個瞬間」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最喜歡兩個人獨處時的哪個瞬間"
+  },
+  {
+    "id": "V1080-Q0167",
+    "question": "今天來聊「最喜歡兩個人獨處時的哪個瞬間」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最喜歡兩個人獨處時的哪個瞬間"
+  },
+  {
+    "id": "V1080-Q0168",
+    "question": "默契挑戰｜最喜歡兩個人獨處時的哪個瞬間。不要先偷看對方答案，寫完再揭曉。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最喜歡兩個人獨處時的哪個瞬間"
+  },
+  {
+    "id": "V1080-Q0169",
+    "question": "關於「對方做什麼會讓你突然覺得很可愛」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方做什麼會讓你突然覺得很可愛"
+  },
+  {
+    "id": "V1080-Q0170",
+    "question": "今天來聊「對方做什麼會讓你突然覺得很可愛」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方做什麼會讓你突然覺得很可愛"
+  },
+  {
+    "id": "V1080-Q0171",
+    "question": "默契挑戰｜對方做什麼會讓你突然覺得很可愛。不要先偷看對方答案，寫完再揭曉。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方做什麼會讓你突然覺得很可愛"
+  },
+  {
+    "id": "V1080-Q0172",
+    "question": "關於「最希望對方多做的一件甜甜小事」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望對方多做的一件甜甜小事"
+  },
+  {
+    "id": "V1080-Q0173",
+    "question": "今天來聊「最希望對方多做的一件甜甜小事」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望對方多做的一件甜甜小事"
+  },
+  {
+    "id": "V1080-Q0174",
+    "question": "默契挑戰｜最希望對方多做的一件甜甜小事。不要先偷看對方答案，寫完再揭曉。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望對方多做的一件甜甜小事"
+  },
+  {
+    "id": "V1080-Q0175",
+    "question": "關於「如果今天只能用一個動作表達愛會做什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果今天只能用一個動作表達愛會做什麼"
+  },
+  {
+    "id": "V1080-Q0176",
+    "question": "今天來聊「如果今天只能用一個動作表達愛會做什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果今天只能用一個動作表達愛會做什麼"
+  },
+  {
+    "id": "V1080-Q0177",
+    "question": "默契挑戰｜如果今天只能用一個動作表達愛會做什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果今天只能用一個動作表達愛會做什麼"
+  },
+  {
+    "id": "V1080-Q0178",
+    "question": "關於「最近一次突然很想黏著對方是什麼時候」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近一次突然很想黏著對方是什麼時候"
+  },
+  {
+    "id": "V1080-Q0179",
+    "question": "今天來聊「最近一次突然很想黏著對方是什麼時候」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近一次突然很想黏著對方是什麼時候"
+  },
+  {
+    "id": "V1080-Q0180",
+    "question": "默契挑戰｜最近一次突然很想黏著對方是什麼時候。不要先偷看對方答案，寫完再揭曉。",
+    "category": "戀愛與親密感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近一次突然很想黏著對方是什麼時候"
+  },
+  {
+    "id": "V1080-Q0181",
+    "question": "關於「心情很差時最希望對方怎麼陪」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "心情很差時最希望對方怎麼陪"
+  },
+  {
+    "id": "V1080-Q0182",
+    "question": "今天來聊「心情很差時最希望對方怎麼陪」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "心情很差時最希望對方怎麼陪"
+  },
+  {
+    "id": "V1080-Q0183",
+    "question": "默契挑戰｜心情很差時最希望對方怎麼陪。不要先偷看對方答案，寫完再揭曉。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "心情很差時最希望對方怎麼陪"
+  },
+  {
+    "id": "V1080-Q0184",
+    "question": "關於「焦慮時最不希望聽到哪句話」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "焦慮時最不希望聽到哪句話"
+  },
+  {
+    "id": "V1080-Q0185",
+    "question": "今天來聊「焦慮時最不希望聽到哪句話」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "焦慮時最不希望聽到哪句話"
+  },
+  {
+    "id": "V1080-Q0186",
+    "question": "默契挑戰｜焦慮時最不希望聽到哪句話。不要先偷看對方答案，寫完再揭曉。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "焦慮時最不希望聽到哪句話"
+  },
+  {
+    "id": "V1080-Q0187",
+    "question": "關於「什麼情況下最需要一個抱抱」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼情況下最需要一個抱抱"
+  },
+  {
+    "id": "V1080-Q0188",
+    "question": "今天來聊「什麼情況下最需要一個抱抱」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼情況下最需要一個抱抱"
+  },
+  {
+    "id": "V1080-Q0189",
+    "question": "默契挑戰｜什麼情況下最需要一個抱抱。不要先偷看對方答案，寫完再揭曉。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼情況下最需要一個抱抱"
+  },
+  {
+    "id": "V1080-Q0190",
+    "question": "關於「你低落時最容易被什麼安慰到」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你低落時最容易被什麼安慰到"
+  },
+  {
+    "id": "V1080-Q0191",
+    "question": "今天來聊「你低落時最容易被什麼安慰到」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你低落時最容易被什麼安慰到"
+  },
+  {
+    "id": "V1080-Q0192",
+    "question": "默契挑戰｜你低落時最容易被什麼安慰到。不要先偷看對方答案，寫完再揭曉。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你低落時最容易被什麼安慰到"
+  },
+  {
+    "id": "V1080-Q0193",
+    "question": "關於「如果需要獨處，希望對方怎麼知道」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果需要獨處，希望對方怎麼知道"
+  },
+  {
+    "id": "V1080-Q0194",
+    "question": "今天來聊「如果需要獨處，希望對方怎麼知道」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果需要獨處，希望對方怎麼知道"
+  },
+  {
+    "id": "V1080-Q0195",
+    "question": "默契挑戰｜如果需要獨處，希望對方怎麼知道。不要先偷看對方答案，寫完再揭曉。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果需要獨處，希望對方怎麼知道"
+  },
+  {
+    "id": "V1080-Q0196",
+    "question": "關於「最近有沒有一件事其實希望對方主動問」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近有沒有一件事其實希望對方主動問"
+  },
+  {
+    "id": "V1080-Q0197",
+    "question": "今天來聊「最近有沒有一件事其實希望對方主動問」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近有沒有一件事其實希望對方主動問"
+  },
+  {
+    "id": "V1080-Q0198",
+    "question": "默契挑戰｜最近有沒有一件事其實希望對方主動問。不要先偷看對方答案，寫完再揭曉。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近有沒有一件事其實希望對方主動問"
+  },
+  {
+    "id": "V1080-Q0199",
+    "question": "關於「什麼樣的回應會讓你覺得被理解」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼樣的回應會讓你覺得被理解"
+  },
+  {
+    "id": "V1080-Q0200",
+    "question": "今天來聊「什麼樣的回應會讓你覺得被理解」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼樣的回應會讓你覺得被理解"
+  },
+  {
+    "id": "V1080-Q0201",
+    "question": "默契挑戰｜什麼樣的回應會讓你覺得被理解。不要先偷看對方答案，寫完再揭曉。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼樣的回應會讓你覺得被理解"
+  },
+  {
+    "id": "V1080-Q0202",
+    "question": "關於「當你很累時希望對方先做什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "當你很累時希望對方先做什麼"
+  },
+  {
+    "id": "V1080-Q0203",
+    "question": "今天來聊「當你很累時希望對方先做什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "當你很累時希望對方先做什麼"
+  },
+  {
+    "id": "V1080-Q0204",
+    "question": "默契挑戰｜當你很累時希望對方先做什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "當你很累時希望對方先做什麼"
+  },
+  {
+    "id": "V1080-Q0205",
+    "question": "關於「最能增加安全感的一個固定習慣」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能增加安全感的一個固定習慣"
+  },
+  {
+    "id": "V1080-Q0206",
+    "question": "今天來聊「最能增加安全感的一個固定習慣」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能增加安全感的一個固定習慣"
+  },
+  {
+    "id": "V1080-Q0207",
+    "question": "默契挑戰｜最能增加安全感的一個固定習慣。不要先偷看對方答案，寫完再揭曉。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能增加安全感的一個固定習慣"
+  },
+  {
+    "id": "V1080-Q0208",
+    "question": "關於「情緒上來時你希望彼此記得什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "情緒上來時你希望彼此記得什麼"
+  },
+  {
+    "id": "V1080-Q0209",
+    "question": "今天來聊「情緒上來時你希望彼此記得什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "情緒上來時你希望彼此記得什麼"
+  },
+  {
+    "id": "V1080-Q0210",
+    "question": "默契挑戰｜情緒上來時你希望彼此記得什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "情緒與安全感",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "情緒上來時你希望彼此記得什麼"
+  },
+  {
+    "id": "V1080-Q0211",
+    "question": "關於「吵架後最希望對方先做的事」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "吵架後最希望對方先做的事"
+  },
+  {
+    "id": "V1080-Q0212",
+    "question": "今天來聊「吵架後最希望對方先做的事」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "吵架後最希望對方先做的事"
+  },
+  {
+    "id": "V1080-Q0213",
+    "question": "默契挑戰｜吵架後最希望對方先做的事。不要先偷看對方答案，寫完再揭曉。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "吵架後最希望對方先做的事"
+  },
+  {
+    "id": "V1080-Q0214",
+    "question": "關於「什麼時候適合先冷靜、什麼時候適合立刻說開」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼時候適合先冷靜、什麼時候適合立刻說開"
+  },
+  {
+    "id": "V1080-Q0215",
+    "question": "今天來聊「什麼時候適合先冷靜、什麼時候適合立刻說開」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼時候適合先冷靜、什麼時候適合立刻說開"
+  },
+  {
+    "id": "V1080-Q0216",
+    "question": "默契挑戰｜什麼時候適合先冷靜、什麼時候適合立刻說開。不要先偷看對方答案，寫完再揭曉。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "什麼時候適合先冷靜、什麼時候適合立刻說開"
+  },
+  {
+    "id": "V1080-Q0217",
+    "question": "關於「道歉時最重要的是哪一部分」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "道歉時最重要的是哪一部分"
+  },
+  {
+    "id": "V1080-Q0218",
+    "question": "今天來聊「道歉時最重要的是哪一部分」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "道歉時最重要的是哪一部分"
+  },
+  {
+    "id": "V1080-Q0219",
+    "question": "默契挑戰｜道歉時最重要的是哪一部分。不要先偷看對方答案，寫完再揭曉。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "道歉時最重要的是哪一部分"
+  },
+  {
+    "id": "V1080-Q0220",
+    "question": "關於「有哪種玩笑在情緒不好時最好不要開」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "有哪種玩笑在情緒不好時最好不要開"
+  },
+  {
+    "id": "V1080-Q0221",
+    "question": "今天來聊「有哪種玩笑在情緒不好時最好不要開」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "有哪種玩笑在情緒不好時最好不要開"
+  },
+  {
+    "id": "V1080-Q0222",
+    "question": "默契挑戰｜有哪種玩笑在情緒不好時最好不要開。不要先偷看對方答案，寫完再揭曉。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "有哪種玩笑在情緒不好時最好不要開"
+  },
+  {
+    "id": "V1080-Q0223",
+    "question": "關於「吵架後怎樣才算真的修復完成」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "吵架後怎樣才算真的修復完成"
+  },
+  {
+    "id": "V1080-Q0224",
+    "question": "今天來聊「吵架後怎樣才算真的修復完成」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "吵架後怎樣才算真的修復完成"
+  },
+  {
+    "id": "V1080-Q0225",
+    "question": "默契挑戰｜吵架後怎樣才算真的修復完成。不要先偷看對方答案，寫完再揭曉。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "吵架後怎樣才算真的修復完成"
+  },
+  {
+    "id": "V1080-Q0226",
+    "question": "關於「最希望彼此避免重複的一個爭執模式」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望彼此避免重複的一個爭執模式"
+  },
+  {
+    "id": "V1080-Q0227",
+    "question": "今天來聊「最希望彼此避免重複的一個爭執模式」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望彼此避免重複的一個爭執模式"
+  },
+  {
+    "id": "V1080-Q0228",
+    "question": "默契挑戰｜最希望彼此避免重複的一個爭執模式。不要先偷看對方答案，寫完再揭曉。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望彼此避免重複的一個爭執模式"
+  },
+  {
+    "id": "V1080-Q0229",
+    "question": "關於「如果發現自己誤會對方會怎麼處理」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果發現自己誤會對方會怎麼處理"
+  },
+  {
+    "id": "V1080-Q0230",
+    "question": "今天來聊「如果發現自己誤會對方會怎麼處理」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果發現自己誤會對方會怎麼處理"
+  },
+  {
+    "id": "V1080-Q0231",
+    "question": "默契挑戰｜如果發現自己誤會對方會怎麼處理。不要先偷看對方答案，寫完再揭曉。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果發現自己誤會對方會怎麼處理"
+  },
+  {
+    "id": "V1080-Q0232",
+    "question": "關於「最能讓你消氣的一個小動作」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能讓你消氣的一個小動作"
+  },
+  {
+    "id": "V1080-Q0233",
+    "question": "今天來聊「最能讓你消氣的一個小動作」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能讓你消氣的一個小動作"
+  },
+  {
+    "id": "V1080-Q0234",
+    "question": "默契挑戰｜最能讓你消氣的一個小動作。不要先偷看對方答案，寫完再揭曉。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最能讓你消氣的一個小動作"
+  },
+  {
+    "id": "V1080-Q0235",
+    "question": "關於「需要和好時誰通常比較適合先開口」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "需要和好時誰通常比較適合先開口"
+  },
+  {
+    "id": "V1080-Q0236",
+    "question": "今天來聊「需要和好時誰通常比較適合先開口」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "需要和好時誰通常比較適合先開口"
+  },
+  {
+    "id": "V1080-Q0237",
+    "question": "默契挑戰｜需要和好時誰通常比較適合先開口。不要先偷看對方答案，寫完再揭曉。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "需要和好時誰通常比較適合先開口"
+  },
+  {
+    "id": "V1080-Q0238",
+    "question": "關於「你希望下一次爭執比這一次做得更好的地方」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你希望下一次爭執比這一次做得更好的地方"
+  },
+  {
+    "id": "V1080-Q0239",
+    "question": "今天來聊「你希望下一次爭執比這一次做得更好的地方」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你希望下一次爭執比這一次做得更好的地方"
+  },
+  {
+    "id": "V1080-Q0240",
+    "question": "默契挑戰｜你希望下一次爭執比這一次做得更好的地方。不要先偷看對方答案，寫完再揭曉。",
+    "category": "吵架與修復",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你希望下一次爭執比這一次做得更好的地方"
+  },
+  {
+    "id": "V1080-Q0241",
+    "question": "關於「你覺得一段關係最重要的三件事」，你的答案是什麼？也猜猜對方會怎麼答。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "你覺得一段關係最重要的三件事"
   },
   {
-    "id": "DQ-0047",
-    "question": "遇到重大選擇時，你最希望兩個人先討論哪件事？",
+    "id": "V1080-Q0242",
+    "question": "今天來聊「你覺得一段關係最重要的三件事」：先各自回答，再看看你們想到的是不是同一件事。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "你覺得一段關係最重要的三件事"
   },
   {
-    "id": "DQ-0048",
-    "question": "你覺得「公平」和「互相體諒」哪個更重要？為什麼？",
+    "id": "V1080-Q0243",
+    "question": "默契挑戰｜你覺得一段關係最重要的三件事。不要先偷看對方答案，寫完再揭曉。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "你覺得一段關係最重要的三件事"
   },
   {
-    "id": "DQ-0049",
-    "question": "如果彼此想法不同，你希望最後怎麼做決定？",
+    "id": "V1080-Q0244",
+    "question": "關於「自由和陪伴之間最舒服的比例」，你的答案是什麼？也猜猜對方會怎麼答。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "自由和陪伴之間最舒服的比例"
   },
   {
-    "id": "DQ-0050",
-    "question": "你最不能接受關係裡出現哪種冷處理？",
+    "id": "V1080-Q0245",
+    "question": "今天來聊「自由和陪伴之間最舒服的比例」：先各自回答，再看看你們想到的是不是同一件事。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "自由和陪伴之間最舒服的比例"
   },
   {
-    "id": "DQ-0051",
-    "question": "你覺得真正的道歉應該包含哪些部分？",
+    "id": "V1080-Q0246",
+    "question": "默契挑戰｜自由和陪伴之間最舒服的比例。不要先偷看對方答案，寫完再揭曉。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "自由和陪伴之間最舒服的比例"
   },
   {
-    "id": "DQ-0052",
-    "question": "金錢、時間、陪伴之中，你覺得目前最需要平衡哪一項？",
+    "id": "V1080-Q0247",
+    "question": "關於「什麼事情一定要彼此誠實」，你的答案是什麼？也猜猜對方會怎麼答。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "什麼事情一定要彼此誠實"
   },
   {
-    "id": "DQ-0053",
-    "question": "你希望彼此保有多少獨處和個人空間？",
+    "id": "V1080-Q0248",
+    "question": "今天來聊「什麼事情一定要彼此誠實」：先各自回答，再看看你們想到的是不是同一件事。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "什麼事情一定要彼此誠實"
   },
   {
-    "id": "DQ-0054",
-    "question": "你覺得兩個人可以有秘密嗎？界線在哪裡？",
+    "id": "V1080-Q0249",
+    "question": "默契挑戰｜什麼事情一定要彼此誠實。不要先偷看對方答案，寫完再揭曉。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "什麼事情一定要彼此誠實"
   },
   {
-    "id": "DQ-0055",
-    "question": "如果未來工作很忙，你希望如何維持關係品質？",
+    "id": "V1080-Q0250",
+    "question": "關於「你覺得承諾最重要的是說到還是做到」，你的答案是什麼？也猜猜對方會怎麼答。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "你覺得承諾最重要的是說到還是做到"
   },
   {
-    "id": "DQ-0056",
-    "question": "你覺得「被理解」和「被記得」最大的差別是什麼？",
+    "id": "V1080-Q0251",
+    "question": "今天來聊「你覺得承諾最重要的是說到還是做到」：先各自回答，再看看你們想到的是不是同一件事。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "你覺得承諾最重要的是說到還是做到"
   },
   {
-    "id": "DQ-0057",
-    "question": "你希望兩個人遇到壓力時先報備還是整理好再說？",
+    "id": "V1080-Q0252",
+    "question": "默契挑戰｜你覺得承諾最重要的是說到還是做到。不要先偷看對方答案，寫完再揭曉。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "你覺得承諾最重要的是說到還是做到"
   },
   {
-    "id": "DQ-0058",
-    "question": "對你來說，什麼行為最能代表尊重？",
+    "id": "V1080-Q0253",
+    "question": "關於「遇到重大決定時希望怎麼一起討論」，你的答案是什麼？也猜猜對方會怎麼答。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "遇到重大決定時希望怎麼一起討論"
   },
   {
-    "id": "DQ-0059",
-    "question": "你覺得伴侶之間哪件事不能只靠默契猜？",
+    "id": "V1080-Q0254",
+    "question": "今天來聊「遇到重大決定時希望怎麼一起討論」：先各自回答，再看看你們想到的是不是同一件事。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "遇到重大決定時希望怎麼一起討論"
   },
   {
-    "id": "DQ-0060",
-    "question": "如果一件事讓其中一人不舒服，另一人應該怎麼處理？",
+    "id": "V1080-Q0255",
+    "question": "默契挑戰｜遇到重大決定時希望怎麼一起討論。不要先偷看對方答案，寫完再揭曉。",
     "category": "價值觀",
-    "introduced_month": "2026-08",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "價值觀"
+    "similarity_group": "遇到重大決定時希望怎麼一起討論"
   },
   {
-    "id": "DQ-0061",
-    "question": "今年剩下的時間最想一起完成哪一件事？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0256",
+    "question": "關於「什麼樣的生活算是成功」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "什麼樣的生活算是成功"
   },
   {
-    "id": "DQ-0062",
-    "question": "如果明年能一起住一個月，你會選哪座城市？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0257",
+    "question": "今天來聊「什麼樣的生活算是成功」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "什麼樣的生活算是成功"
   },
   {
-    "id": "DQ-0063",
-    "question": "你希望五年後你們的普通一天長什麼樣子？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0258",
+    "question": "默契挑戰｜什麼樣的生活算是成功。不要先偷看對方答案，寫完再揭曉。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "什麼樣的生活算是成功"
   },
   {
-    "id": "DQ-0064",
-    "question": "如果一起存一筆共同基金，最想拿來做什麼？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0259",
+    "question": "關於「你覺得浪漫和實際哪一個更重要」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "你覺得浪漫和實際哪一個更重要"
   },
   {
-    "id": "DQ-0065",
-    "question": "未來最想一起養成哪個健康習慣？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0260",
+    "question": "今天來聊「你覺得浪漫和實際哪一個更重要」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "你覺得浪漫和實際哪一個更重要"
   },
   {
-    "id": "DQ-0066",
-    "question": "如果要為下一次旅行設定一個主題，會是什麼？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0261",
+    "question": "默契挑戰｜你覺得浪漫和實際哪一個更重要。不要先偷看對方答案，寫完再揭曉。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "你覺得浪漫和實際哪一個更重要"
   },
   {
-    "id": "DQ-0067",
-    "question": "你希望未來每年固定慶祝哪一個只屬於你們的日子？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0262",
+    "question": "關於「什麼事情可以不同意但仍然尊重彼此」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "什麼事情可以不同意但仍然尊重彼此"
   },
   {
-    "id": "DQ-0068",
-    "question": "如果一起搬家，你最重視地點、空間還是生活機能？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0263",
+    "question": "今天來聊「什麼事情可以不同意但仍然尊重彼此」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "什麼事情可以不同意但仍然尊重彼此"
   },
   {
-    "id": "DQ-0069",
-    "question": "你最期待和對方一起經歷哪個人生階段？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0264",
+    "question": "默契挑戰｜什麼事情可以不同意但仍然尊重彼此。不要先偷看對方答案，寫完再揭曉。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "什麼事情可以不同意但仍然尊重彼此"
   },
   {
-    "id": "DQ-0070",
-    "question": "如果能提前看見一年後的一張照片，你希望畫面是什麼？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0265",
+    "question": "關於「關係裡最不能被踩的一條界線」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "關係裡最不能被踩的一條界線"
   },
   {
-    "id": "DQ-0071",
-    "question": "你希望未來彼此在工作上扮演什麼角色？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0266",
+    "question": "今天來聊「關係裡最不能被踩的一條界線」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "關係裡最不能被踩的一條界線"
   },
   {
-    "id": "DQ-0072",
-    "question": "如果要一起完成一個長期作品，你想做什麼？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0267",
+    "question": "默契挑戰｜關係裡最不能被踩的一條界線。不要先偷看對方答案，寫完再揭曉。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "關係裡最不能被踩的一條界線"
   },
   {
-    "id": "DQ-0073",
-    "question": "你最希望下一次週年時你們比現在多做到哪件事？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0268",
+    "question": "關於「你希望兩個人遇到壓力時成為怎樣的隊友」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "你希望兩個人遇到壓力時成為怎樣的隊友"
   },
   {
-    "id": "DQ-0074",
-    "question": "如果出國生活，哪一件事最需要先講清楚？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0269",
+    "question": "今天來聊「你希望兩個人遇到壓力時成為怎樣的隊友」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "你希望兩個人遇到壓力時成為怎樣的隊友"
   },
   {
-    "id": "DQ-0075",
-    "question": "你希望未來的家裡如何保留彼此的個性？",
-    "category": "未來規劃",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0270",
+    "question": "默契挑戰｜你希望兩個人遇到壓力時成為怎樣的隊友。不要先偷看對方答案，寫完再揭曉。",
+    "category": "價值觀",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "未來規劃"
+    "similarity_group": "你希望兩個人遇到壓力時成為怎樣的隊友"
   },
   {
-    "id": "DQ-0076",
-    "question": "下一次約會你最想要熱鬧還是安靜？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0271",
+    "question": "關於「一起旅行時最願意把錢花在哪裡」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "一起旅行時最願意把錢花在哪裡"
   },
   {
-    "id": "DQ-0077",
-    "question": "如果只能用一千元安排一天約會，你會怎麼安排？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0272",
+    "question": "今天來聊「一起旅行時最願意把錢花在哪裡」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "一起旅行時最願意把錢花在哪裡"
   },
   {
-    "id": "DQ-0078",
-    "question": "哪一個曾去過的地方最想再和對方去一次？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0273",
+    "question": "默契挑戰｜一起旅行時最願意把錢花在哪裡。不要先偷看對方答案，寫完再揭曉。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "一起旅行時最願意把錢花在哪裡"
   },
   {
-    "id": "DQ-0079",
-    "question": "如果今天立刻出發兩天一夜，你會帶對方去哪裡？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0274",
+    "question": "關於「哪種支出你覺得最值得」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "哪種支出你覺得最值得"
   },
   {
-    "id": "DQ-0080",
-    "question": "你最喜歡一起旅行時對方的哪個樣子？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0275",
+    "question": "今天來聊「哪種支出你覺得最值得」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "哪種支出你覺得最值得"
   },
   {
-    "id": "DQ-0081",
-    "question": "下一次約會最想吃新餐廳還是回訪愛店？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0276",
+    "question": "默契挑戰｜哪種支出你覺得最值得。不要先偷看對方答案，寫完再揭曉。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "哪種支出你覺得最值得"
   },
   {
-    "id": "DQ-0082",
-    "question": "如果安排一場不拍照的約會，你想做什麼？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0277",
+    "question": "關於「如果突然多出一筆獎金最想怎麼用」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "如果突然多出一筆獎金最想怎麼用"
   },
   {
-    "id": "DQ-0083",
-    "question": "哪種交通方式最適合你們的小旅行？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0278",
+    "question": "今天來聊「如果突然多出一筆獎金最想怎麼用」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "如果突然多出一筆獎金最想怎麼用"
   },
   {
-    "id": "DQ-0084",
-    "question": "你希望下一次旅行裡留一段什麼樣的空白時間？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0279",
+    "question": "默契挑戰｜如果突然多出一筆獎金最想怎麼用。不要先偷看對方答案，寫完再揭曉。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "如果突然多出一筆獎金最想怎麼用"
   },
   {
-    "id": "DQ-0085",
-    "question": "如果只能選海邊、山上、城市或溫泉，你會選哪個？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0280",
+    "question": "關於「一起生活後哪些費用適合分開、哪些適合一起」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "一起生活後哪些費用適合分開、哪些適合一起"
   },
   {
-    "id": "DQ-0086",
-    "question": "你最想和對方一起看哪一種季節景色？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0281",
+    "question": "今天來聊「一起生活後哪些費用適合分開、哪些適合一起」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "一起生活後哪些費用適合分開、哪些適合一起"
   },
   {
-    "id": "DQ-0087",
-    "question": "如果約會中突然下大雨，你希望怎麼繼續？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0282",
+    "question": "默契挑戰｜一起生活後哪些費用適合分開、哪些適合一起。不要先偷看對方答案，寫完再揭曉。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "一起生活後哪些費用適合分開、哪些適合一起"
   },
   {
-    "id": "DQ-0088",
-    "question": "哪一餐最適合成為你們下一次重要日子的慶祝？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0283",
+    "question": "關於「你比較重視存錢還是當下體驗」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "你比較重視存錢還是當下體驗"
   },
   {
-    "id": "DQ-0089",
-    "question": "你最想一起住哪種特別住宿？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0284",
+    "question": "今天來聊「你比較重視存錢還是當下體驗」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "你比較重視存錢還是當下體驗"
   },
   {
-    "id": "DQ-0090",
-    "question": "如果要重現第一次約會，你會保留什麼、改變什麼？",
-    "category": "約會與旅行",
-    "introduced_month": "2026-09",
+    "id": "V1080-Q0285",
+    "question": "默契挑戰｜你比較重視存錢還是當下體驗。不要先偷看對方答案，寫完再揭曉。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "約會與旅行"
+    "similarity_group": "你比較重視存錢還是當下體驗"
   },
   {
-    "id": "DQ-0091",
-    "question": "你小時候最喜歡的玩具或收藏是什麼？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0286",
+    "question": "關於「如果要一起完成一個大額目標會選什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "如果要一起完成一個大額目標會選什麼"
   },
   {
-    "id": "DQ-0092",
-    "question": "你最想帶對方回去看哪個成長地點？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0287",
+    "question": "今天來聊「如果要一起完成一個大額目標會選什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "如果要一起完成一個大額目標會選什麼"
   },
   {
-    "id": "DQ-0093",
-    "question": "哪一個童年味道會讓你立刻安心？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0288",
+    "question": "默契挑戰｜如果要一起完成一個大額目標會選什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "如果要一起完成一個大額目標會選什麼"
   },
   {
-    "id": "DQ-0094",
-    "question": "小時候的你最希望現在的伴侶知道什麼？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0289",
+    "question": "關於「買禮物時你更重視價格、實用還是心意」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "買禮物時你更重視價格、實用還是心意"
   },
   {
-    "id": "DQ-0095",
-    "question": "你學生時期最常聽哪一類音樂？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0290",
+    "question": "今天來聊「買禮物時你更重視價格、實用還是心意」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "買禮物時你更重視價格、實用還是心意"
   },
   {
-    "id": "DQ-0096",
-    "question": "哪一件童年糗事最想講給對方聽？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0291",
+    "question": "默契挑戰｜買禮物時你更重視價格、實用還是心意。不要先偷看對方答案，寫完再揭曉。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "買禮物時你更重視價格、實用還是心意"
   },
   {
-    "id": "DQ-0097",
-    "question": "你小時候最期待哪一個節日？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0292",
+    "question": "關於「你覺得最理想的生活品質是什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "你覺得最理想的生活品質是什麼"
   },
   {
-    "id": "DQ-0098",
-    "question": "如果能讓對方看見你人生中的一天，你會選哪一天？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0293",
+    "question": "今天來聊「你覺得最理想的生活品質是什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "你覺得最理想的生活品質是什麼"
   },
   {
-    "id": "DQ-0099",
-    "question": "你最早記得的生日畫面是什麼？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0294",
+    "question": "默契挑戰｜你覺得最理想的生活品質是什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "你覺得最理想的生活品質是什麼"
   },
   {
-    "id": "DQ-0100",
-    "question": "你小時候遇到難過時通常怎麼辦？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0295",
+    "question": "關於「什麼東西你願意買貴一點換取舒服」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "什麼東西你願意買貴一點換取舒服"
   },
   {
-    "id": "DQ-0101",
-    "question": "哪一位家人對你的個性影響最大？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0296",
+    "question": "今天來聊「什麼東西你願意買貴一點換取舒服」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "什麼東西你願意買貴一點換取舒服"
   },
   {
-    "id": "DQ-0102",
-    "question": "你以前最想成為什麼樣的大人？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0297",
+    "question": "默契挑戰｜什麼東西你願意買貴一點換取舒服。不要先偷看對方答案，寫完再揭曉。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "什麼東西你願意買貴一點換取舒服"
   },
   {
-    "id": "DQ-0103",
-    "question": "有哪個老地方雖然普通但對你很重要？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0298",
+    "question": "關於「如果這個月只能留一筆娛樂預算會用在哪裡」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "如果這個月只能留一筆娛樂預算會用在哪裡"
   },
   {
-    "id": "DQ-0104",
-    "question": "哪首歌最像你的青春期？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0299",
+    "question": "今天來聊「如果這個月只能留一筆娛樂預算會用在哪裡」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "如果這個月只能留一筆娛樂預算會用在哪裡"
   },
   {
-    "id": "DQ-0105",
-    "question": "如果要交換一本成長日記，你最想看對方哪個年紀？",
-    "category": "回憶與童年",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0300",
+    "question": "默契挑戰｜如果這個月只能留一筆娛樂預算會用在哪裡。不要先偷看對方答案，寫完再揭曉。",
+    "category": "金錢與生活方式",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "回憶與童年"
+    "similarity_group": "如果這個月只能留一筆娛樂預算會用在哪裡"
   },
   {
-    "id": "DQ-0106",
-    "question": "如果對方變成一種甜點，會是什麼？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0301",
+    "question": "關於「一年後最希望你們正在做什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "一年後最希望你們正在做什麼"
   },
   {
-    "id": "DQ-0107",
-    "question": "如果你們是動畫角色，誰比較像主角、誰像吐槽役？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0302",
+    "question": "今天來聊「一年後最希望你們正在做什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "一年後最希望你們正在做什麼"
   },
   {
-    "id": "DQ-0108",
-    "question": "如果卡皮可以說一句話，你猜牠第一句會說什麼？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0303",
+    "question": "默契挑戰｜一年後最希望你們正在做什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "一年後最希望你們正在做什麼"
   },
   {
-    "id": "DQ-0109",
-    "question": "如果對方是一種天氣，今天會是什麼？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0304",
+    "question": "關於「最想一起完成的一個人生清單」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "最想一起完成的一個人生清單"
   },
   {
-    "id": "DQ-0110",
-    "question": "如果只能用三個表情符號形容對方，你會選哪些？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0305",
+    "question": "今天來聊「最想一起完成的一個人生清單」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "最想一起完成的一個人生清單"
   },
   {
-    "id": "DQ-0111",
-    "question": "如果你們交換身體一天，第一件事會做什麼？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0306",
+    "question": "默契挑戰｜最想一起完成的一個人生清單。不要先偷看對方答案，寫完再揭曉。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "最想一起完成的一個人生清單"
   },
   {
-    "id": "DQ-0112",
-    "question": "如果要替對方設計一個遊戲技能，會是什麼？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0307",
+    "question": "關於「如果能一起住在另一個城市一年會選哪裡」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "如果能一起住在另一個城市一年會選哪裡"
   },
   {
-    "id": "DQ-0113",
-    "question": "如果兩個人一起參加實境節目，最可能是哪一種？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0308",
+    "question": "今天來聊「如果能一起住在另一個城市一年會選哪裡」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "如果能一起住在另一個城市一年會選哪裡"
   },
   {
-    "id": "DQ-0114",
-    "question": "如果對方是一張黑膠，封面會長什麼樣子？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0309",
+    "question": "默契挑戰｜如果能一起住在另一個城市一年會選哪裡。不要先偷看對方答案，寫完再揭曉。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "如果能一起住在另一個城市一年會選哪裡"
   },
   {
-    "id": "DQ-0115",
-    "question": "如果今天是世界末日，晚餐要吃什麼？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0310",
+    "question": "關於「最希望未來的家有什麼角落」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "最希望未來的家有什麼角落"
   },
   {
-    "id": "DQ-0116",
-    "question": "如果可以把一個吵架瞬間改成喜劇，你會改哪段？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0311",
+    "question": "今天來聊「最希望未來的家有什麼角落」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "最希望未來的家有什麼角落"
   },
   {
-    "id": "DQ-0117",
-    "question": "如果你們共同養一隻幻想生物，會叫什麼名字？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0312",
+    "question": "默契挑戰｜最希望未來的家有什麼角落。不要先偷看對方答案，寫完再揭曉。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "最希望未來的家有什麼角落"
   },
   {
-    "id": "DQ-0118",
-    "question": "如果對方突然中一千萬，你猜第一筆會花在哪裡？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0313",
+    "question": "關於「五年後最希望彼此沒有失去什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "五年後最希望彼此沒有失去什麼"
   },
   {
-    "id": "DQ-0119",
-    "question": "如果把你們的關係拍成電影，片名會是什麼？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0314",
+    "question": "今天來聊「五年後最希望彼此沒有失去什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "五年後最希望彼此沒有失去什麼"
   },
   {
-    "id": "DQ-0120",
-    "question": "如果今天只能用歌詞溝通，你會先傳哪一句？",
-    "category": "輕鬆怪問題",
-    "introduced_month": "2026-10",
+    "id": "V1080-Q0315",
+    "question": "默契挑戰｜五年後最希望彼此沒有失去什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
     "active": true,
-    "similarity_group": "輕鬆怪問題"
+    "similarity_group": "五年後最希望彼此沒有失去什麼"
+  },
+  {
+    "id": "V1080-Q0316",
+    "question": "關於「如果一起養成一個長期習慣會選什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果一起養成一個長期習慣會選什麼"
+  },
+  {
+    "id": "V1080-Q0317",
+    "question": "今天來聊「如果一起養成一個長期習慣會選什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果一起養成一個長期習慣會選什麼"
+  },
+  {
+    "id": "V1080-Q0318",
+    "question": "默契挑戰｜如果一起養成一個長期習慣會選什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果一起養成一個長期習慣會選什麼"
+  },
+  {
+    "id": "V1080-Q0319",
+    "question": "關於「最想一起學會的一項技能」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起學會的一項技能"
+  },
+  {
+    "id": "V1080-Q0320",
+    "question": "今天來聊「最想一起學會的一項技能」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起學會的一項技能"
+  },
+  {
+    "id": "V1080-Q0321",
+    "question": "默契挑戰｜最想一起學會的一項技能。不要先偷看對方答案，寫完再揭曉。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想一起學會的一項技能"
+  },
+  {
+    "id": "V1080-Q0322",
+    "question": "關於「未來回頭看現在，希望自己會感謝哪個決定」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "未來回頭看現在，希望自己會感謝哪個決定"
+  },
+  {
+    "id": "V1080-Q0323",
+    "question": "今天來聊「未來回頭看現在，希望自己會感謝哪個決定」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "未來回頭看現在，希望自己會感謝哪個決定"
+  },
+  {
+    "id": "V1080-Q0324",
+    "question": "默契挑戰｜未來回頭看現在，希望自己會感謝哪個決定。不要先偷看對方答案，寫完再揭曉。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "未來回頭看現在，希望自己會感謝哪個決定"
+  },
+  {
+    "id": "V1080-Q0325",
+    "question": "關於「如果能保證成功最想一起嘗試什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果能保證成功最想一起嘗試什麼"
+  },
+  {
+    "id": "V1080-Q0326",
+    "question": "今天來聊「如果能保證成功最想一起嘗試什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果能保證成功最想一起嘗試什麼"
+  },
+  {
+    "id": "V1080-Q0327",
+    "question": "默契挑戰｜如果能保證成功最想一起嘗試什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果能保證成功最想一起嘗試什麼"
+  },
+  {
+    "id": "V1080-Q0328",
+    "question": "關於「最想和對方一起看到哪個人生階段」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想和對方一起看到哪個人生階段"
+  },
+  {
+    "id": "V1080-Q0329",
+    "question": "今天來聊「最想和對方一起看到哪個人生階段」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想和對方一起看到哪個人生階段"
+  },
+  {
+    "id": "V1080-Q0330",
+    "question": "默契挑戰｜最想和對方一起看到哪個人生階段。不要先偷看對方答案，寫完再揭曉。",
+    "category": "未來與夢想",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最想和對方一起看到哪個人生階段"
+  },
+  {
+    "id": "V1080-Q0331",
+    "question": "關於「最近工作上最希望被對方理解的壓力」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近工作上最希望被對方理解的壓力"
+  },
+  {
+    "id": "V1080-Q0332",
+    "question": "今天來聊「最近工作上最希望被對方理解的壓力」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近工作上最希望被對方理解的壓力"
+  },
+  {
+    "id": "V1080-Q0333",
+    "question": "默契挑戰｜最近工作上最希望被對方理解的壓力。不要先偷看對方答案，寫完再揭曉。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近工作上最希望被對方理解的壓力"
+  },
+  {
+    "id": "V1080-Q0334",
+    "question": "關於「最近最為自己感到驕傲的一件事」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近最為自己感到驕傲的一件事"
+  },
+  {
+    "id": "V1080-Q0335",
+    "question": "今天來聊「最近最為自己感到驕傲的一件事」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近最為自己感到驕傲的一件事"
+  },
+  {
+    "id": "V1080-Q0336",
+    "question": "默契挑戰｜最近最為自己感到驕傲的一件事。不要先偷看對方答案，寫完再揭曉。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近最為自己感到驕傲的一件事"
+  },
+  {
+    "id": "V1080-Q0337",
+    "question": "關於「你覺得對方最有天份的能力是什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你覺得對方最有天份的能力是什麼"
+  },
+  {
+    "id": "V1080-Q0338",
+    "question": "今天來聊「你覺得對方最有天份的能力是什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你覺得對方最有天份的能力是什麼"
+  },
+  {
+    "id": "V1080-Q0339",
+    "question": "默契挑戰｜你覺得對方最有天份的能力是什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你覺得對方最有天份的能力是什麼"
+  },
+  {
+    "id": "V1080-Q0340",
+    "question": "關於「最希望對方在低潮時記得自己的哪個優點」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望對方在低潮時記得自己的哪個優點"
+  },
+  {
+    "id": "V1080-Q0341",
+    "question": "今天來聊「最希望對方在低潮時記得自己的哪個優點」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望對方在低潮時記得自己的哪個優點"
+  },
+  {
+    "id": "V1080-Q0342",
+    "question": "默契挑戰｜最希望對方在低潮時記得自己的哪個優點。不要先偷看對方答案，寫完再揭曉。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最希望對方在低潮時記得自己的哪個優點"
+  },
+  {
+    "id": "V1080-Q0343",
+    "question": "關於「如果換工作最重要的三個條件」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果換工作最重要的三個條件"
+  },
+  {
+    "id": "V1080-Q0344",
+    "question": "今天來聊「如果換工作最重要的三個條件」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果換工作最重要的三個條件"
+  },
+  {
+    "id": "V1080-Q0345",
+    "question": "默契挑戰｜如果換工作最重要的三個條件。不要先偷看對方答案，寫完再揭曉。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果換工作最重要的三個條件"
+  },
+  {
+    "id": "V1080-Q0346",
+    "question": "關於「你希望對方怎麼支持你的野心」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你希望對方怎麼支持你的野心"
+  },
+  {
+    "id": "V1080-Q0347",
+    "question": "今天來聊「你希望對方怎麼支持你的野心」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你希望對方怎麼支持你的野心"
+  },
+  {
+    "id": "V1080-Q0348",
+    "question": "默契挑戰｜你希望對方怎麼支持你的野心。不要先偷看對方答案，寫完再揭曉。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你希望對方怎麼支持你的野心"
+  },
+  {
+    "id": "V1080-Q0349",
+    "question": "關於「最近有哪件事讓你覺得自己變成熟了」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近有哪件事讓你覺得自己變成熟了"
+  },
+  {
+    "id": "V1080-Q0350",
+    "question": "今天來聊「最近有哪件事讓你覺得自己變成熟了」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近有哪件事讓你覺得自己變成熟了"
+  },
+  {
+    "id": "V1080-Q0351",
+    "question": "默契挑戰｜最近有哪件事讓你覺得自己變成熟了。不要先偷看對方答案，寫完再揭曉。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "最近有哪件事讓你覺得自己變成熟了"
+  },
+  {
+    "id": "V1080-Q0352",
+    "question": "關於「你覺得彼此在哪方面互相影響最多」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你覺得彼此在哪方面互相影響最多"
+  },
+  {
+    "id": "V1080-Q0353",
+    "question": "今天來聊「你覺得彼此在哪方面互相影響最多」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你覺得彼此在哪方面互相影響最多"
+  },
+  {
+    "id": "V1080-Q0354",
+    "question": "默契挑戰｜你覺得彼此在哪方面互相影響最多。不要先偷看對方答案，寫完再揭曉。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "你覺得彼此在哪方面互相影響最多"
+  },
+  {
+    "id": "V1080-Q0355",
+    "question": "關於「如果一起做一個小專案會想做什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果一起做一個小專案會想做什麼"
+  },
+  {
+    "id": "V1080-Q0356",
+    "question": "今天來聊「如果一起做一個小專案會想做什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果一起做一個小專案會想做什麼"
+  },
+  {
+    "id": "V1080-Q0357",
+    "question": "默契挑戰｜如果一起做一個小專案會想做什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果一起做一個小專案會想做什麼"
+  },
+  {
+    "id": "V1080-Q0358",
+    "question": "關於「今年最想讓自己進步的一個能力」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "今年最想讓自己進步的一個能力"
+  },
+  {
+    "id": "V1080-Q0359",
+    "question": "今天來聊「今年最想讓自己進步的一個能力」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "今年最想讓自己進步的一個能力"
+  },
+  {
+    "id": "V1080-Q0360",
+    "question": "默契挑戰｜今年最想讓自己進步的一個能力。不要先偷看對方答案，寫完再揭曉。",
+    "category": "工作與成長",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "今年最想讓自己進步的一個能力"
+  },
+  {
+    "id": "V1080-Q0361",
+    "question": "關於「如果兩人交換身體一天最想先做什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果兩人交換身體一天最想先做什麼"
+  },
+  {
+    "id": "V1080-Q0362",
+    "question": "今天來聊「如果兩人交換身體一天最想先做什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果兩人交換身體一天最想先做什麼"
+  },
+  {
+    "id": "V1080-Q0363",
+    "question": "默契挑戰｜如果兩人交換身體一天最想先做什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果兩人交換身體一天最想先做什麼"
+  },
+  {
+    "id": "V1080-Q0364",
+    "question": "關於「如果中了樂透第一個共同決定會是什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果中了樂透第一個共同決定會是什麼"
+  },
+  {
+    "id": "V1080-Q0365",
+    "question": "今天來聊「如果中了樂透第一個共同決定會是什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果中了樂透第一個共同決定會是什麼"
+  },
+  {
+    "id": "V1080-Q0366",
+    "question": "默契挑戰｜如果中了樂透第一個共同決定會是什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果中了樂透第一個共同決定會是什麼"
+  },
+  {
+    "id": "V1080-Q0367",
+    "question": "關於「如果只能帶三樣東西去荒島會怎麼分配」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果只能帶三樣東西去荒島會怎麼分配"
+  },
+  {
+    "id": "V1080-Q0368",
+    "question": "今天來聊「如果只能帶三樣東西去荒島會怎麼分配」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果只能帶三樣東西去荒島會怎麼分配"
+  },
+  {
+    "id": "V1080-Q0369",
+    "question": "默契挑戰｜如果只能帶三樣東西去荒島會怎麼分配。不要先偷看對方答案，寫完再揭曉。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果只能帶三樣東西去荒島會怎麼分配"
+  },
+  {
+    "id": "V1080-Q0370",
+    "question": "關於「如果你們是一部電影會是什麼類型」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果你們是一部電影會是什麼類型"
+  },
+  {
+    "id": "V1080-Q0371",
+    "question": "今天來聊「如果你們是一部電影會是什麼類型」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果你們是一部電影會是什麼類型"
+  },
+  {
+    "id": "V1080-Q0372",
+    "question": "默契挑戰｜如果你們是一部電影會是什麼類型。不要先偷看對方答案，寫完再揭曉。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果你們是一部電影會是什麼類型"
+  },
+  {
+    "id": "V1080-Q0373",
+    "question": "關於「如果能瞬間移動今晚最想去哪裡」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果能瞬間移動今晚最想去哪裡"
+  },
+  {
+    "id": "V1080-Q0374",
+    "question": "今天來聊「如果能瞬間移動今晚最想去哪裡」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果能瞬間移動今晚最想去哪裡"
+  },
+  {
+    "id": "V1080-Q0375",
+    "question": "默契挑戰｜如果能瞬間移動今晚最想去哪裡。不要先偷看對方答案，寫完再揭曉。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果能瞬間移動今晚最想去哪裡"
+  },
+  {
+    "id": "V1080-Q0376",
+    "question": "關於「如果養一隻虛構生物會選什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果養一隻虛構生物會選什麼"
+  },
+  {
+    "id": "V1080-Q0377",
+    "question": "今天來聊「如果養一隻虛構生物會選什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果養一隻虛構生物會選什麼"
+  },
+  {
+    "id": "V1080-Q0378",
+    "question": "默契挑戰｜如果養一隻虛構生物會選什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果養一隻虛構生物會選什麼"
+  },
+  {
+    "id": "V1080-Q0379",
+    "question": "關於「如果明天世界放假一天最想怎麼過」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果明天世界放假一天最想怎麼過"
+  },
+  {
+    "id": "V1080-Q0380",
+    "question": "今天來聊「如果明天世界放假一天最想怎麼過」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果明天世界放假一天最想怎麼過"
+  },
+  {
+    "id": "V1080-Q0381",
+    "question": "默契挑戰｜如果明天世界放假一天最想怎麼過。不要先偷看對方答案，寫完再揭曉。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果明天世界放假一天最想怎麼過"
+  },
+  {
+    "id": "V1080-Q0382",
+    "question": "關於「如果只能保留一個共同回憶會選哪個」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果只能保留一個共同回憶會選哪個"
+  },
+  {
+    "id": "V1080-Q0383",
+    "question": "今天來聊「如果只能保留一個共同回憶會選哪個」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果只能保留一個共同回憶會選哪個"
+  },
+  {
+    "id": "V1080-Q0384",
+    "question": "默契挑戰｜如果只能保留一個共同回憶會選哪個。不要先偷看對方答案，寫完再揭曉。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果只能保留一個共同回憶會選哪個"
+  },
+  {
+    "id": "V1080-Q0385",
+    "question": "關於「如果一起參加實境節目最可能是哪一種」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果一起參加實境節目最可能是哪一種"
+  },
+  {
+    "id": "V1080-Q0386",
+    "question": "今天來聊「如果一起參加實境節目最可能是哪一種」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果一起參加實境節目最可能是哪一種"
+  },
+  {
+    "id": "V1080-Q0387",
+    "question": "默契挑戰｜如果一起參加實境節目最可能是哪一種。不要先偷看對方答案，寫完再揭曉。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果一起參加實境節目最可能是哪一種"
+  },
+  {
+    "id": "V1080-Q0388",
+    "question": "關於「如果兩個人開一間奇怪的小店會賣什麼」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果兩個人開一間奇怪的小店會賣什麼"
+  },
+  {
+    "id": "V1080-Q0389",
+    "question": "今天來聊「如果兩個人開一間奇怪的小店會賣什麼」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果兩個人開一間奇怪的小店會賣什麼"
+  },
+  {
+    "id": "V1080-Q0390",
+    "question": "默契挑戰｜如果兩個人開一間奇怪的小店會賣什麼。不要先偷看對方答案，寫完再揭曉。",
+    "category": "腦洞與假設",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "如果兩個人開一間奇怪的小店會賣什麼"
+  },
+  {
+    "id": "V1080-Q0391",
+    "question": "關於「對方現在最想收到的小禮物」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方現在最想收到的小禮物"
+  },
+  {
+    "id": "V1080-Q0392",
+    "question": "今天來聊「對方現在最想收到的小禮物」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方現在最想收到的小禮物"
+  },
+  {
+    "id": "V1080-Q0393",
+    "question": "默契挑戰｜對方現在最想收到的小禮物。不要先偷看對方答案，寫完再揭曉。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方現在最想收到的小禮物"
+  },
+  {
+    "id": "V1080-Q0394",
+    "question": "關於「對方最近最想吃的東西」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最近最想吃的東西"
+  },
+  {
+    "id": "V1080-Q0395",
+    "question": "今天來聊「對方最近最想吃的東西」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最近最想吃的東西"
+  },
+  {
+    "id": "V1080-Q0396",
+    "question": "默契挑戰｜對方最近最想吃的東西。不要先偷看對方答案，寫完再揭曉。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最近最想吃的東西"
+  },
+  {
+    "id": "V1080-Q0397",
+    "question": "關於「對方最想去的下一個旅行地點」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最想去的下一個旅行地點"
+  },
+  {
+    "id": "V1080-Q0398",
+    "question": "今天來聊「對方最想去的下一個旅行地點」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最想去的下一個旅行地點"
+  },
+  {
+    "id": "V1080-Q0399",
+    "question": "默契挑戰｜對方最想去的下一個旅行地點。不要先偷看對方答案，寫完再揭曉。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最想去的下一個旅行地點"
+  },
+  {
+    "id": "V1080-Q0400",
+    "question": "關於「對方今天最需要的是抱抱、稱讚、陪伴還是空間」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方今天最需要的是抱抱、稱讚、陪伴還是空間"
+  },
+  {
+    "id": "V1080-Q0401",
+    "question": "今天來聊「對方今天最需要的是抱抱、稱讚、陪伴還是空間」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方今天最需要的是抱抱、稱讚、陪伴還是空間"
+  },
+  {
+    "id": "V1080-Q0402",
+    "question": "默契挑戰｜對方今天最需要的是抱抱、稱讚、陪伴還是空間。不要先偷看對方答案，寫完再揭曉。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方今天最需要的是抱抱、稱讚、陪伴還是空間"
+  },
+  {
+    "id": "V1080-Q0403",
+    "question": "關於「對方最可能偷偷重看哪張合照」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最可能偷偷重看哪張合照"
+  },
+  {
+    "id": "V1080-Q0404",
+    "question": "今天來聊「對方最可能偷偷重看哪張合照」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最可能偷偷重看哪張合照"
+  },
+  {
+    "id": "V1080-Q0405",
+    "question": "默契挑戰｜對方最可能偷偷重看哪張合照。不要先偷看對方答案，寫完再揭曉。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最可能偷偷重看哪張合照"
+  },
+  {
+    "id": "V1080-Q0406",
+    "question": "關於「對方最喜歡你哪一套穿搭」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最喜歡你哪一套穿搭"
+  },
+  {
+    "id": "V1080-Q0407",
+    "question": "今天來聊「對方最喜歡你哪一套穿搭」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最喜歡你哪一套穿搭"
+  },
+  {
+    "id": "V1080-Q0408",
+    "question": "默契挑戰｜對方最喜歡你哪一套穿搭。不要先偷看對方答案，寫完再揭曉。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最喜歡你哪一套穿搭"
+  },
+  {
+    "id": "V1080-Q0409",
+    "question": "關於「對方最容易因為什麼小事開心」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最容易因為什麼小事開心"
+  },
+  {
+    "id": "V1080-Q0410",
+    "question": "今天來聊「對方最容易因為什麼小事開心」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最容易因為什麼小事開心"
+  },
+  {
+    "id": "V1080-Q0411",
+    "question": "默契挑戰｜對方最容易因為什麼小事開心。不要先偷看對方答案，寫完再揭曉。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最容易因為什麼小事開心"
+  },
+  {
+    "id": "V1080-Q0412",
+    "question": "關於「對方最近最擔心的一件事」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最近最擔心的一件事"
+  },
+  {
+    "id": "V1080-Q0413",
+    "question": "今天來聊「對方最近最擔心的一件事」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最近最擔心的一件事"
+  },
+  {
+    "id": "V1080-Q0414",
+    "question": "默契挑戰｜對方最近最擔心的一件事。不要先偷看對方答案，寫完再揭曉。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最近最擔心的一件事"
+  },
+  {
+    "id": "V1080-Q0415",
+    "question": "關於「對方最想一起完成的近期行程」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最想一起完成的近期行程"
+  },
+  {
+    "id": "V1080-Q0416",
+    "question": "今天來聊「對方最想一起完成的近期行程」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最想一起完成的近期行程"
+  },
+  {
+    "id": "V1080-Q0417",
+    "question": "默契挑戰｜對方最想一起完成的近期行程。不要先偷看對方答案，寫完再揭曉。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方最想一起完成的近期行程"
+  },
+  {
+    "id": "V1080-Q0418",
+    "question": "關於「對方如果突然獲得一天假最可能怎麼過」，你的答案是什麼？也猜猜對方會怎麼答。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方如果突然獲得一天假最可能怎麼過"
+  },
+  {
+    "id": "V1080-Q0419",
+    "question": "今天來聊「對方如果突然獲得一天假最可能怎麼過」：先各自回答，再看看你們想到的是不是同一件事。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方如果突然獲得一天假最可能怎麼過"
+  },
+  {
+    "id": "V1080-Q0420",
+    "question": "默契挑戰｜對方如果突然獲得一天假最可能怎麼過。不要先偷看對方答案，寫完再揭曉。",
+    "category": "默契猜猜看",
+    "introduced_month": "2026-07",
+    "active": true,
+    "similarity_group": "對方如果突然獲得一天假最可能怎麼過"
   }
 ]
